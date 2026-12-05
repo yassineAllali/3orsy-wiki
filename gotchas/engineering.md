@@ -1,0 +1,11 @@
+# Gotchas — engineering
+
+- [2026-08-22] Angular SSR without the `BootstrapContext` parameter in the `main.server.ts` export breaks SSR → always export it ([agent spec](../wiki/ops/agent-operating-spec.md))
+- [2026-08-22] Browser APIs touched during SSR crash the render → inject `PLATFORM_ID` and guard DOM/localStorage access with `isPlatformBrowser` ([agent spec](../wiki/ops/agent-operating-spec.md))
+- [2026-08-22] A missing `<base href="/">` makes chunks load relative to the route and breaks navigation → keep it in `index.html` ([agent spec](../wiki/ops/agent-operating-spec.md))
+- [2026-08-22] Deleting fabricated fields loses the model for real data → set neutral values (`rating: '—'`, `reviews: 0`) and render empty states ([agent spec](../wiki/ops/agent-operating-spec.md))
+- [2026-08-22] `git commit --amend` after a pre-commit hook failure rewrites the previous commit → fix, re-stage, new commit ([agent spec](../wiki/ops/agent-operating-spec.md))
+- [2026-08-22] Jest globals in `.spec.ts` break the Angular dev server → exclude `.spec.ts` from `tsconfig.app.json` ([T-FE-10](../wiki/roadmap/launch-cards.md))
+- [2026-08-22] Slow Jest compilation → `jest-preset-angular` with `isolatedModules: true`; fixtures in `src/testing/fixtures/`; thresholds 90% statements/functions/lines, 65% branches ([T-FE-10](../wiki/roadmap/launch-cards.md))
+- [2026-08-19] Smoke assertions passed against a `vercel.json` catch-all that returned 200 for every URL → break every new assertion once on purpose before trusting it ([agent spec](../wiki/ops/agent-operating-spec.md))
+- [2026-08-19] Agents closed cards reporting SSG and slug resolution that were not in `main` → verify claims against source, never against the completion report ([agent spec](../wiki/ops/agent-operating-spec.md))

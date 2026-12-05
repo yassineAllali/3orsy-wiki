@@ -1,18 +1,41 @@
 # Owner of every keyed 3orsy value. Changed only by PR.
 #
 # key (domain.fact, kebab-case, permanent):
-#   value:    the value, exactly as it must appear in prose as {key: value}
-#   page:     wiki page that explains it (relative path)
-#   decision: decision file that set it (NNNN), if any
-#   status:   active | retired   (retired keys are never reused)
+#   value:       exactly as it must appear in prose as {key: value}
+#   page:        wiki page that explains it
+#   decision:    decision file that set it (NNNN), if any
+#   status:      active | retired   (retired keys are never reused)
+#   notion_key:  the key it had in the Notion Key Index, for tracing archive references
 #
-# Example shape (not a real fact):
-# pricing.free-end:
-#   value: "YYYY-MM-DD"
-#   page: wiki/business/pricing.md
-#   decision: "0000"
-#   status: active
-#
-# Populated in Phase 3 (Notion migration). Never invent a value.
+# Never invent a value.
 
-{}
+product.category-count:
+  value: "7"
+  page: wiki/product/marketplace.md
+  notion_key: BIB.product.categories
+  status: active
+product.cities:
+  value: "Casablanca, Rabat, Marrakech"
+  page: wiki/product/marketplace.md
+  notion_key: BIB.product.cities
+  status: active
+roadmap.launch-date:
+  value: "~1 November 2026"
+  page: wiki/roadmap/launch-plan.md
+  notion_key: RM.date.launch
+  status: active
+roadmap.freeze-date:
+  value: "4 October 2026"
+  page: wiki/roadmap/launch-plan.md
+  notion_key: RM.date.freeze
+  status: active
+roadmap.checkpoint-date:
+  value: "15 September 2026"
+  page: wiki/roadmap/launch-plan.md
+  notion_key: RM.date.checkpoint
+  status: active
+roadmap.day1-vendor-target:
+  value: "80–100 verified vendors"
+  page: wiki/roadmap/launch-plan.md
+  notion_key: RM.bar.day-1
+  status: active
