@@ -31,7 +31,7 @@ Domains: `product` · `business` · `brand` · `culture` · `trust` · `engineer
 
 ## 3. Facts
 
-- A value appears in prose **only** as `{key: value}`, e.g. `{pricing.free-end: 2027-09-30}`. CI fails if the value differs from `facts.yaml` or if a keyed value appears without its key.
+- A value appears in prose **only** as `{key: value}`, e.g. `{pricing.free-end: YYYY-MM-DD}`. CI fails if the value differs from `facts.yaml` or if a keyed value appears without its key.
 - Keys are `domain.fact`, kebab-case, permanent, never renamed. Retire a key with `status: retired`; never reuse it.
 - **Never invent a value.** If a fact has no key and no stated source, write `UNKNOWN — needs owner` and say so in your reply.
 - Changing a fact: edit `facts.yaml` → update the `{key: value}` occurrences (`grep -rn "{key"`) → run `scripts/lint` → write a decision file → open a PR.
