@@ -54,3 +54,28 @@ pricing.paid-start:
   page: wiki/business/business-model.md
   notion_key: BM.pricing.paid-start
   status: active
+pricing.free-end:
+  value: "30 September 2027"
+  page: wiki/legal/contrat-prestataire.md
+  notion_key: BM.pricing.free-end
+  status: active
+pricing.notice:
+  value: "at least 60 days before it applies"
+  page: wiki/legal/contrat-prestataire.md
+  notion_key: BM.pricing.notice
+  status: active
+legal.retention-vendor:
+  value: "one year after the contract ends"
+  page: wiki/legal/contrat-prestataire.md
+  notion_key: PC.retention.vendor
+  status: active
+legal.retention-couple:
+  value: "two years from transmission"
+  page: wiki/legal/politique-confidentialite.md
+  notion_key: PC.retention.couple
+  status: active
+legal.retention-technical:
+  value: "13 months"
+  page: wiki/legal/politique-confidentialite.md
+  notion_key: PC.retention.technical
+  status: active
