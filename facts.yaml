@@ -39,3 +39,18 @@ roadmap.day1-vendor-target:
   page: wiki/roadmap/launch-plan.md
   notion_key: RM.bar.day-1
   status: active
+engineering.aws-region:
+  value: "eu-west-3 (Paris)"
+  page: wiki/engineering/standards.md
+  notion_key: ENG.region
+  status: active
+engineering.monthly-cost:
+  value: "~$50–80/month"
+  page: wiki/engineering/standards.md
+  notion_key: ENG.cost
+  status: active
+pricing.paid-start:
+  value: "October 2027"
+  page: wiki/business/business-model.md
+  notion_key: BM.pricing.paid-start
+  status: active
