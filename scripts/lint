@@ -1,0 +1,248 @@
+#!/usr/bin/env python3
+"""Deterministic checks for the 3orsy wiki. Exit 1 on any error.
+
+Usage: scripts/lint [ROOT]          (ROOT defaults to the repo root)
+
+Checks
+  facts      facts.yaml shape: key format, value, status, page/decision exist
+  refs       every {key: value} in prose: key exists, active, value matches
+  unkeyed    an active fact value appearing in prose without its key
+  links      relative markdown links resolve; no [[wikilinks]]
+  budget     always-loaded set (CLAUDE.md, brief, red-lines, index) <= 4000 tokens
+  decisions  file name, frontmatter, status, supersede links are reciprocal
+  index      every wiki page, decision, gotchas file and skill is listed in index.md
+  gotchas    every bullet follows `- [YYYY-MM-DD] ... ([evidence](link))`
+  log        every heading follows `## [YYYY-MM-DD] <type> | <summary>`
+
+Scope: fact checks (refs, unkeyed) skip raw/ (immutable sources), decisions/ and
+log.md (history may quote old values), and code spans/fences (examples).
+"""
+import re
+import sys
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent)
+ALWAYS_LOADED = ["CLAUDE.md", "brief.md", "red-lines.md", "index.md"]
+TOKEN_BUDGET = 4000
+CHARS_PER_TOKEN = 3.5  # conservative estimate; Arabic/French tokenise denser than English
+KEY_RE = re.compile(r"^[a-z0-9-]+(\.[a-z0-9-]+)+$")
+REF_RE = re.compile(r"\{([a-z0-9-]+(?:\.[a-z0-9-]+)+):\s*([^{}]+?)\}")
+LINK_RE = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
+DECISION_STATUS = {"proposed", "accepted", "superseded", "rejected"}
+DECISION_FIELDS = ["id", "title", "status", "date", "deciders", "supersedes", "superseded_by", "keys"]
+LOG_TYPES = {"setup", "harvest", "migrate", "lint", "decision"}
+SKIP_DIRS = {".git", ".obsidian", ".trash", "node_modules"}
+
+errors = []
+
+
+def err(check, where, msg):
+    errors.append(f"[{check}] {where}: {msg}")
+
+
+def rel(p):
+    return p.relative_to(ROOT).as_posix()
+
+
+def md_files():
+    for p in sorted(ROOT.rglob("*.md")):
+        if not SKIP_DIRS.intersection(p.relative_to(ROOT).parts):
+            yield p
+
+
+def strip_code(text):
+    text = re.sub(r"```.*?```", lambda m: "\n" * m.group(0).count("\n"), text, flags=re.S)
+    return re.sub(r"`[^`\n]*`", "", text)
+
+
+def frontmatter(text):
+    m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+    if not m:
+        return None
+    try:
+        return yaml.safe_load(m.group(1)) or {}
+    except yaml.YAMLError:
+        return None
+
+
+# ---------------------------------------------------------------- facts
+def load_facts():
+    path = ROOT / "facts.yaml"
+    if not path.exists():
+        err("facts", "facts.yaml", "missing")
+        return {}
+    try:
+        data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError as e:
+        err("facts", "facts.yaml", f"invalid YAML: {e}")
+        return {}
+    if not isinstance(data, dict):
+        err("facts", "facts.yaml", "top level must be a mapping")
+        return {}
+    for key, f in data.items():
+        where = f"facts.yaml:{key}"
+        if not KEY_RE.match(str(key)):
+            err("facts", where, "key must be domain.fact, lowercase kebab-case")
+        if not isinstance(f, dict) or "value" not in f:
+            err("facts", where, "needs a `value`")
+            continue
+        if f.get("status", "active") not in {"active", "retired"}:
+            err("facts", where, "status must be active or retired")
+        if f.get("page") and not (ROOT / f["page"]).exists():
+            err("facts", where, f"page {f['page']} does not exist")
+        if f.get("decision") and not list((ROOT / "decisions").glob(f"{f['decision']}-*.md")):
+            err("facts", where, f"decision {f['decision']} does not exist")
+    return data
+
+
+def fact_scope(p):
+    r = rel(p)
+    return not (r.startswith("raw/") or r.startswith("decisions/") or r == "log.md")
+
+
+def check_refs_and_unkeyed(facts):
+    active = {k: str(f["value"]) for k, f in facts.items()
+              if isinstance(f, dict) and "value" in f and f.get("status", "active") == "active"}
+    for p in md_files():
+        if not fact_scope(p):
+            continue
+        text = strip_code(p.read_text(encoding="utf-8"))
+        for n, line in enumerate(text.splitlines(), 1):
+            for key, val in REF_RE.findall(line):
+                where = f"{rel(p)}:{n}"
+                if key not in facts:
+                    err("refs", where, f"{{{key}}} is not in facts.yaml")
+                elif facts[key].get("status") == "retired":
+                    err("refs", where, f"{{{key}}} is retired")
+                elif val.strip() != str(facts[key]["value"]):
+                    err("refs", where, f"{{{key}}} says '{val.strip()}', facts.yaml says '{facts[key]['value']}'")
+            bare = REF_RE.sub("", line)
+            for key, val in active.items():
+                if len(val) >= 4 and re.search(rf"(?<![\w]){re.escape(val)}(?![\w])", bare):
+                    err("unkeyed", f"{rel(p)}:{n}", f"value '{val}' of {key} appears without its key; write {{{key}: {val}}}")
+
+
+# ---------------------------------------------------------------- links
+def check_links():
+    for p in md_files():
+        if rel(p).startswith("raw/"):
+            continue
+        text = strip_code(p.read_text(encoding="utf-8"))
+        for n, line in enumerate(text.splitlines(), 1):
+            if "[[" in line and "]]" in line:
+                err("links", f"{rel(p)}:{n}", "[[wikilink]] found; use a relative markdown link")
+            for target in LINK_RE.findall(line):
+                if re.match(r"^(https?:|mailto:|#)", target):
+                    continue
+                path = target.split("#")[0]
+                if path and not (p.parent / path).resolve().exists():
+                    err("links", f"{rel(p)}:{n}", f"broken link {target}")
+
+
+# ---------------------------------------------------------------- budget
+def check_budget():
+    chars = 0
+    for name in ALWAYS_LOADED:
+        f = ROOT / name
+        if not f.exists():
+            err("budget", name, "always-loaded file missing")
+            continue
+        chars += len(f.read_text(encoding="utf-8"))
+    tokens = int(chars / CHARS_PER_TOKEN)
+    if tokens > TOKEN_BUDGET:
+        err("budget", "+".join(ALWAYS_LOADED), f"~{tokens} tokens > {TOKEN_BUDGET}; move detail into on-demand pages")
+    return tokens
+
+
+# ---------------------------------------------------------------- decisions
+def check_decisions():
+    ddir = ROOT / "decisions"
+    found = {}
+    for p in sorted(ddir.glob("*.md")) if ddir.exists() else []:
+        if p.name == "_template.md":
+            continue
+        m = re.match(r"^(\d{4})-[a-z0-9-]+\.md$", p.name)
+        if not m:
+            err("decisions", rel(p), "file name must be NNNN-kebab-slug.md")
+            continue
+        fm = frontmatter(p.read_text(encoding="utf-8"))
+        if fm is None:
+            err("decisions", rel(p), "missing or invalid YAML frontmatter")
+            continue
+        for field in DECISION_FIELDS:
+            if field not in fm:
+                err("decisions", rel(p), f"frontmatter missing `{field}`")
+        if str(fm.get("id")) != m.group(1):
+            err("decisions", rel(p), f"id {fm.get('id')!r} does not match file number {m.group(1)}")
+        if m.group(1) in found:
+            err("decisions", rel(p), f"duplicate number {m.group(1)}")
+        if fm.get("status") not in DECISION_STATUS:
+            err("decisions", rel(p), f"status must be one of {sorted(DECISION_STATUS)}")
+        if (fm.get("status") == "superseded") != bool(fm.get("superseded_by")):
+            err("decisions", rel(p), "status superseded and superseded_by must go together")
+        found[m.group(1)] = (p, fm)
+    for num, (p, fm) in found.items():
+        for field, back in (("supersedes", "superseded_by"), ("superseded_by", "supersedes")):
+            other = fm.get(field)
+            if not other:
+                continue
+            other = str(other)
+            if other not in found:
+                err("decisions", rel(p), f"{field} {other} does not exist")
+            elif str(found[other][1].get(back)) != num:
+                err("decisions", rel(p), f"{field} {other}, but {other} has {back}={found[other][1].get(back)!r}")
+
+
+# ---------------------------------------------------------------- index
+def check_index():
+    idx = ROOT / "index.md"
+    if not idx.exists():
+        return
+    linked = {(ROOT / t.split("#")[0]).resolve() for t in LINK_RE.findall(idx.read_text(encoding="utf-8"))}
+    must = list((ROOT / "wiki").rglob("*.md")) + list((ROOT / "gotchas").glob("*.md")) \
+        + [p for p in (ROOT / "decisions").glob("*.md") if p.name != "_template.md"] \
+        + list((ROOT / "skills").glob("*/SKILL.md"))
+    for p in must:
+        if p.resolve() not in linked:
+            err("index", rel(p), "not listed in index.md")
+
+
+# ---------------------------------------------------------------- gotchas / log
+def check_gotchas():
+    for p in sorted((ROOT / "gotchas").glob("*.md")):
+        for n, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
+            if line.startswith("- ") and not re.match(r"^- \[\d{4}-\d{2}-\d{2}\] .+ \(\[[^\]]+\]\([^)]+\)\)\s*$", line):
+                err("gotchas", f"{rel(p)}:{n}", "use `- [YYYY-MM-DD] what bit us → what to do instead ([evidence](link))`")
+
+
+def check_log():
+    p = ROOT / "log.md"
+    if not p.exists():
+        err("log", "log.md", "missing")
+        return
+    for n, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
+        if line.startswith("## "):
+            m = re.match(r"^## \[\d{4}-\d{2}-\d{2}\] ([a-z]+) \| .+$", line)
+            if not m or m.group(1) not in LOG_TYPES:
+                err("log", f"log.md:{n}", f"heading must be `## [YYYY-MM-DD] <{'|'.join(sorted(LOG_TYPES))}> | summary`")
+
+
+def main():
+    facts = load_facts()
+    check_refs_and_unkeyed(facts)
+    check_links()
+    tokens = check_budget()
+    check_decisions()
+    check_index()
+    check_gotchas()
+    check_log()
+    for e in errors:
+        print(e)
+    print(f"{'FAIL' if errors else 'OK'}: {len(errors)} error(s), {len(facts)} fact(s), always-loaded ~{tokens}/{TOKEN_BUDGET} tokens")
+    sys.exit(1 if errors else 0)
+
+
+if __name__ == "__main__":
+    main()

@@ -9,3 +9,6 @@ Design agreed with Yassine after research and a grilling session. See [0001](dec
 
 ## [2026-12-05] setup | Phase 1 skeleton
 CLAUDE.md, brief and red-lines stubs, index, facts.yaml schema, decision template, Obsidian config, folder layout.
+
+## [2026-12-05] setup | Phase 2 lint and CI
+scripts/lint (facts, refs, unkeyed, links, budget, decisions, index, gotchas, log), scripts/test_lint.py proving each check fails, GitHub Action incl. PR-only protected paths.

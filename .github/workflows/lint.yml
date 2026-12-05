@@ -1,0 +1,45 @@
+name: lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml==6.0.3
+      - name: Lint tests (every check must be able to fail)
+        run: python3 scripts/test_lint.py
+      - name: Lint
+        run: scripts/lint
+
+      # Write tiers: facts.yaml, red-lines.md, raw/, wiki/legal/ change only through a PR.
+      # A direct push to main that touches them fails here.
+      - name: Protected paths came through a PR
+        if: github.event_name == 'push' && github.event.before != '0000000000000000000000000000000000000000'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          bad=0
+          for sha in $(git rev-list --no-merges "${{ github.event.before }}..${{ github.sha }}"); do
+            files=$(git diff-tree --no-commit-id --name-only -r "$sha" | grep -E '^(facts\.yaml|red-lines\.md|raw/|wiki/legal/)' || true)
+            [ -z "$files" ] && continue
+            prs=$(gh api "repos/${{ github.repository }}/commits/$sha/pulls" --jq 'map(select(.merged_at != null)) | length')
+            if [ "$prs" = "0" ]; then
+              echo "::error::$sha changed protected paths without a merged PR:"; echo "$files"; bad=1
+            fi
+          done
+          exit $bad
