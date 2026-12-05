@@ -10,7 +10,7 @@ Checks
   links      relative markdown links resolve; no [[wikilinks]]
   budget     always-loaded set (CLAUDE.md, brief, red-lines, index) <= 4000 tokens
   decisions  file name, frontmatter, status, supersede links are reciprocal
-  index      every wiki page, decision, gotchas file and skill is listed in index.md
+  index      every wiki page, gotchas file and skill in index.md; every decision in decisions/index.md
   gotchas    every bullet follows `- [YYYY-MM-DD] ... ([evidence](link))`
   log        every heading follows `## [YYYY-MM-DD] <type> | <summary>`
 
@@ -161,7 +161,7 @@ def check_decisions():
     ddir = ROOT / "decisions"
     found = {}
     for p in sorted(ddir.glob("*.md")) if ddir.exists() else []:
-        if p.name == "_template.md":
+        if p.name in ("_template.md", "index.md"):
             continue
         m = re.match(r"^(\d{4})-[a-z0-9-]+\.md$", p.name)
         if not m:
@@ -197,16 +197,23 @@ def check_decisions():
 
 # ---------------------------------------------------------------- index
 def check_index():
-    idx = ROOT / "index.md"
-    if not idx.exists():
-        return
-    linked = {(ROOT / t.split("#")[0]).resolve() for t in LINK_RE.findall(idx.read_text(encoding="utf-8"))}
+    """Root index.md lists every wiki page, gotchas file and skill (always loaded, so it stays lean).
+    decisions/index.md lists every decision; the root index links to it."""
+    def linked_from(idx):
+        if not idx.exists():
+            err("index", rel(idx), "missing")
+            return set()
+        return {(idx.parent / t.split("#")[0]).resolve() for t in LINK_RE.findall(idx.read_text(encoding="utf-8"))}
+    root = linked_from(ROOT / "index.md")
     must = list((ROOT / "wiki").rglob("*.md")) + list((ROOT / "gotchas").glob("*.md")) \
-        + [p for p in (ROOT / "decisions").glob("*.md") if p.name != "_template.md"] \
-        + list((ROOT / "skills").glob("*/SKILL.md"))
+        + list((ROOT / "skills").glob("*/SKILL.md")) + [ROOT / "decisions" / "index.md"]
     for p in must:
-        if p.resolve() not in linked:
+        if p.resolve() not in root:
             err("index", rel(p), "not listed in index.md")
+    dec = linked_from(ROOT / "decisions" / "index.md")
+    for p in (ROOT / "decisions").glob("*.md"):
+        if p.name not in ("_template.md", "index.md") and p.resolve() not in dec:
+            err("index", rel(p), "not listed in decisions/index.md")
 
 
 # ---------------------------------------------------------------- gotchas / log

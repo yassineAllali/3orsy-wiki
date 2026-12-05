@@ -10,8 +10,8 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 LINT = REPO / "scripts" / "lint"
 
-FACT = 'pricing.free-end:\n  value: "2099-01-31"\n  page: wiki/business/pricing.md\n  status: active\n'
-PAGE = "# Pricing\n\nFree period ends {pricing.free-end: 2099-01-31}.\n"
+FACT = '\ntest.fixture-date:\n  value: "2099-01-31"\n  page: wiki/business/fixture.md\n  status: active\n'
+PAGE = "# Fixture\n\nEnds {test.fixture-date: 2099-01-31}.\n"
 
 
 def w(root, path, text, append=False):
@@ -22,33 +22,34 @@ def w(root, path, text, append=False):
 
 
 def with_fact(root):
-    w(root, "facts.yaml", FACT)
-    w(root, "wiki/business/pricing.md", PAGE)
-    w(root, "index.md", "\n- [Pricing](wiki/business/pricing.md) — pricing\n", append=True)
+    w(root, "facts.yaml", FACT, append=True)
+    w(root, "wiki/business/fixture.md", PAGE)
+    w(root, "index.md", "\n- [Fixture](wiki/business/fixture.md) — fixture\n", append=True)
 
 
 def superseding_pair(root, back_ref):
     d = "---\nid: \"{id}\"\ntitle: T\nstatus: {st}\ndate: 2026-12-05\ndeciders: [Y]\nsupersedes: {sup}\nsuperseded_by: {by}\nkeys: []\n---\n"
-    w(root, "decisions/0002-a.md", d.format(id="0002", st="superseded", sup="null", by='"0003"'))
-    w(root, "decisions/0003-b.md", d.format(id="0003", st="accepted", sup=back_ref, by="null"))
-    w(root, "index.md", "\n- [2](decisions/0002-a.md)\n- [3](decisions/0003-b.md)\n", append=True)
+    w(root, "decisions/9001-a.md", d.format(id="9001", st="superseded", sup="null", by='"9002"'))
+    w(root, "decisions/9002-b.md", d.format(id="9002", st="accepted", sup=back_ref, by="null"))
+    w(root, "decisions/index.md", "\n- [2](9001-a.md)\n- [3](9002-b.md)\n", append=True)
 
 
 PASS = {
     "baseline": lambda r: None,
     "keyed fact": with_fact,
-    "value inside code span is ignored": lambda r: (with_fact(r), w(r, "wiki/business/pricing.md", "\nExample: `2099-01-31`\n", True)),
-    "reciprocal supersede": lambda r: superseding_pair(r, '"0002"'),
+    "value inside code span is ignored": lambda r: (with_fact(r), w(r, "wiki/business/fixture.md", "\nExample: `2099-01-31`\n", True)),
+    "reciprocal supersede": lambda r: superseding_pair(r, '"9001"'),
 }
 
 FAIL = {
     "facts": lambda r: w(r, "facts.yaml", 'Bad_Key:\n  value: "x"\n'),
-    "refs": lambda r: (with_fact(r), w(r, "wiki/business/pricing.md", "{pricing.free-end: 2000-01-01}\n", True)),
-    "unkeyed": lambda r: (with_fact(r), w(r, "wiki/business/pricing.md", "Ends on 2099-01-31.\n", True)),
+    "refs": lambda r: (with_fact(r), w(r, "wiki/business/fixture.md", "{test.fixture-date: 2000-01-01}\n", True)),
+    "unkeyed": lambda r: (with_fact(r), w(r, "wiki/business/fixture.md", "Ends on 2099-01-31.\n", True)),
     "links": lambda r: w(r, "brief.md", "\n[x](nowhere.md)\n", True),
     "links ": lambda r: w(r, "brief.md", "\n[[pricing]]\n", True),
     "budget": lambda r: w(r, "brief.md", "\n" + "word " * 4000, True),
-    "decisions": lambda r: w(r, "decisions/0002-x.md", "---\nid: \"0002\"\ntitle: T\nstatus: maybe\n---\n"),
+    "index ": lambda r: w(r, "decisions/9003-y.md", "---\nid: \"9003\"\ntitle: T\nstatus: accepted\ndate: 2026-12-05\ndeciders: [Y]\nsupersedes: null\nsuperseded_by: null\nkeys: []\n---\n"),
+    "decisions": lambda r: w(r, "decisions/9004-x.md", "---\nid: \"9004\"\ntitle: T\nstatus: maybe\n---\n"),
     "decisions ": lambda r: superseding_pair(r, "null"),
     "index": lambda r: w(r, "wiki/product/orphan.md", "# Orphan\n"),
     "gotchas": lambda r: (w(r, "gotchas/engineering.md", "- no date, no evidence\n"),

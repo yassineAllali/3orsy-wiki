@@ -79,3 +79,23 @@ legal.retention-technical:
   page: wiki/legal/politique-confidentialite.md
   notion_key: PC.retention.technical
   status: active
+brand.tagline:
+  value: "Mabrouk! Votre mariage commence ici."
+  page: wiki/brand/brand-strategy.md
+  notion_key: BRD.copy.tagline
+  status: active
+brand.promise:
+  value: "Choisissez en confiance — meilleure qualité, prix justes, zéro doute."
+  page: wiki/brand/brand-strategy.md
+  notion_key: BRD.copy.promise
+  status: active
+brand.trust-line:
+  value: "Chaque prestataire visité et vérifié · Réactivité vérifiée, réponse rapide · Contact direct, sans commission."
+  page: wiki/brand/brand-strategy.md
+  notion_key: BRD.copy.trust-line
+  status: active
+brand.quote-sent:
+  value: "C'est parti ! Nos prestataires sont sélectionnés aussi pour leur réactivité — réponse dans les meilleurs délais."
+  page: wiki/brand/brand-strategy.md
+  notion_key: BRD.copy.quote-sent
+  status: active
