@@ -1,0 +1,18 @@
+# Owner of every keyed 3orsy value. Changed only by PR.
+#
+# key (domain.fact, kebab-case, permanent):
+#   value:    the value, exactly as it must appear in prose as {key: value}
+#   page:     wiki page that explains it (relative path)
+#   decision: decision file that set it (NNNN), if any
+#   status:   active | retired   (retired keys are never reused)
+#
+# Example shape (not a real fact):
+# pricing.free-end:
+#   value: "YYYY-MM-DD"
+#   page: wiki/business/pricing.md
+#   decision: "0000"
+#   status: active
+#
+# Populated in Phase 3 (Notion migration). Never invent a value.
+
+{}
