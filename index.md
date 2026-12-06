@@ -38,6 +38,7 @@
 - [Agent operating spec](wiki/ops/agent-operating-spec.md) — card format, gates, completion rule
 - [Red-line guidelines](wiki/ops/red-line-guidelines.md) — each red line as an instruction; enforcement
 - [Infrastructure runbook](wiki/ops/infrastructure-runbook.md) — hibernate, restore, logs, rollback, rebuild
+- [Branch rulesets](wiki/ops/branch-rulesets.md) — how to apply the branching rules as GitHub rulesets (deferred)
 
 ## Roadmap (status lives in Jira KAN)
 - No current plan — launch on hold, re-plan pending ([decision 0053](decisions/0053-launch-on-hold-plan-archived.md))
