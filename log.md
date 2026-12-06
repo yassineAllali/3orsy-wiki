@@ -26,3 +26,5 @@ Price display, login-based approval, strings.ts kept; AR UI copy MSA without sha
 Karpathy-inspired posture for all agents, all work: never guess, one question at a time, push back, simplest thing, surgical changes, verifiable goals, report own calls.
 
 ## [2026-12-06] decision | Infrastructure docs consolidated into the wiki, verified against live AWS (decision 0065)
+
+## [2026-12-06] harvest | RDS found running while hibernated; auto-stop rule fixed to RDS-EVENT-0154 (run by Yassine), guard unproven

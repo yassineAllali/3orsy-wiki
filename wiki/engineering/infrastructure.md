@@ -48,9 +48,8 @@ Plain environment variables in the task definition: `SPRING_PROFILES_ACTIVE` (`p
 {engineering.monthly-cost: ~$73/month} when running, estimated, not a measured bill: Fargate prod ~$14 · Fargate UAT ~$10 · RDS 2× ~$28 · ALB ~$16 · CloudWatch Logs ~$2 · CloudFront, Route 53, S3 ~$1 each · Parameter Store free. Hibernated: about $20/month (ALB, S3, CloudFront, Route 53, ECR keep running). Vercel is billed separately.
 
 ## State on 2026-12-06
-- Hibernated: both ECS services at desired count 0.
-- **Both RDS instances are running** (`available`), so the hibernation is incomplete and the databases bill while idle.
-- RDS auto-restart guard deployed: EventBridge rule `auto-stop-3orsy-rds` (enabled) → Lambda `rds-auto-stop` (python3.12), which re-stops an instance AWS restarts after 7 days (`RDS-EVENT-0006`).
+- Hibernated: both ECS services at desired count 0; both RDS instances stopped on 2026-12-06. They had been running idle since at least late November: the guard below never fired.
+- RDS auto-restart guard: EventBridge rule `auto-stop-3orsy-rds` → Lambda `rds-auto-stop` (python3.12), meant to re-stop an instance AWS starts after 7 days stopped. Until 2026-12-06 the rule matched `RDS-EVENT-0006` (a reboot), so it never saw an auto-start; it now matches `RDS-EVENT-0154`. Whether the Lambda's stop succeeds at that moment is unverified ([open questions](../product/open-questions.md#infrastructure)).
 
 ## Not deployed
 Described as in place by earlier docs or required by the target design; absent from the account on 2026-12-06. Tracked in [open questions](../product/open-questions.md#infrastructure).
