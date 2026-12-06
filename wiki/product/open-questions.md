@@ -15,6 +15,13 @@ Reference. Undecided items, each with its default. When one is decided: write a 
 - Diaspora-based vendors in France/Belgium — adjacent market or distraction? (GDPR)
 - Does the CNDP declaration apply to the prospect database and couple data? **Blocking for outreach at volume.** `confirm with counsel`
 
+## Legal (human-only — Yassine, with counsel)
+- **Contrat Art. 5 and privacy policy §3 say 3orsy measures vendor response time; it doesn't at launch** ([decision 0054](../../decisions/0054-response-time-measurement-stays-deferred.md)). Correct both before the first vendor signs. `confirm with counsel`
+
+## Code tasks from wiki decisions (need Jira cards)
+- `3orsy-ui` still ships نݣافة and نقافة alongside نكافة → use نكافة only ([decision 0056](../../decisions/0056-negafa-arabic-spelling-plain-kaf.md)).
+- French strings without a space before `! ? : ;` → apply the rule ([decision 0057](../../decisions/0057-tagline-and-french-punctuation.md)).
+
 ## Culture and voice
 - Open cultural questions → [wedding culture](../culture/ceremony-arc.md).
 - Native-reviewer validation of the voice lexicon is still owed.

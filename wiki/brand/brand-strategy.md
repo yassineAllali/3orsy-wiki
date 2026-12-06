@@ -21,8 +21,9 @@ If 3orsy were a person: the one at the celebration who knows everyone, connects 
 ## Messaging
 | Slot | Text |
 |---|---|
-| Tagline | {brand.tagline: Mabrouk! Votre mariage commence ici.} |
+| Tagline | {brand.tagline: Mabrouk ! Votre mariage commence ici.} |
 | Value proposition | "Les meilleurs prestataires de mariage du Maroc, sélectionnés pour votre grand jour." |
+| French punctuation | Space before `! ? : ;` in all French copy, narrow non-breaking in the app ([decision 0057](../../decisions/0057-tagline-and-french-punctuation.md)) |
 | Brand promise | {brand.promise: Choisissez en confiance — meilleure qualité, prix justes, zéro doute.} |
 | Trust line (approved) | {brand.trust-line: Chaque prestataire visité et vérifié · Réactivité vérifiée, réponse rapide · Contact direct, sans commission.} |
 | Quote sent (approved) | {brand.quote-sent: C'est parti ! Nos prestataires sont sélectionnés aussi pour leur réactivité — réponse dans les meilleurs délais.} |
@@ -55,7 +56,7 @@ Warmth is a placement decision, not a global dial.
 | Deep Green | `#2f4a3f` | Accent — trust |
 | Ink | `#221f1a` | Text — warm black |
 
-Typography: headings Cormorant Garamond · body Manrope · Arabic Cairo (check the negafa glyph specifically; it breaks in many fonts).
+Typography: headings Cormorant Garamond · body Manrope · Arabic Cairo (negafa uses plain kaf, نكافة — no special glyph; [decision 0056](../../decisions/0056-negafa-arabic-spelling-plain-kaf.md)).
 
 Elements: diamond (◆) motif · warm editorial photography of real Moroccan weddings · subtle zellige-inspired patterns, never overwhelming · generous whitespace. Principles: warmth over sterility · elegance through restraint · Moroccan without cliché · celebration in the details. Never: generic stock wedding photos · cold corporate blues · gradients and "tech" styling · Arabic as an afterthought.
 

@@ -1,19 +1,21 @@
 # First launch plan
 
+> **Archived 2026-12-06 — not current.** Snapshot of the plan as it stood when work paused (last Notion edit 2026-09-07). Launch is on hold with no date and the 15 Sep checkpoint was never held ([decision 0053](../../../decisions/0053-launch-on-hold-plan-archived.md)). Reuse content only through the new plan.
+
 Reference + explanation. Card bodies → [launch cards](launch-cards.md). Task **status lives in Jira KAN**; ✅ markers from Notion were removed in migration, ⏸️ deferrals kept (scope decisions). Source: Notion First Launch Roadmap, last edited 2026-09-07 (migrated 2026-12-05).
 
 **Agent-executable plan from working product to public launch {roadmap.launch-date: ~1 November 2026}.**
 
 Everything that must be true on launch day, and nothing else. Anything valuable but not launch-blocking → [Northstar Roadmap](northstar.md).
 
-Read first: [Agent Operating Spec](../ops/agent-operating-spec.md) (card format, gates) · [Red-Line Guidelines](../ops/red-line-guidelines.md)
+Read first: [Agent Operating Spec](../../ops/agent-operating-spec.md) (card format, gates) · [Red-Line Guidelines](../../ops/red-line-guidelines.md)
 
 
 # 1. How to read this page
 
 **§4 is the order of work.** §5–§11 are the cards themselves, by track. §12 is the one dated decision, §13 the go/no-go bar, §14 the risks.
 
-Cards are the unit of work. Gates: Agent Operating Spec §3. History and reversed decisions: [Decision Log](../../decisions/). Where this page and the Bible disagree, [Bible §14](../../red-lines.md) wins.
+Cards are the unit of work. Gates: Agent Operating Spec §3. History and reversed decisions: [Decision Log](../../../decisions/). Where this page and the Bible disagree, [Bible §14](../../../red-lines.md) wins.
 
 ---
 
@@ -38,7 +40,7 @@ Six run in parallel on agents. One runs serially on Yassine and sets the launch 
 | **SUP** 🔴 | Sourcing, outreach, verification, onboarding | Yassine. Agents prepare only. ❌ Serial — **the critical path** |
 | **ENG** | Environments, CI/CD, guardrails, security, load, observability | Agents · parallel |
 | **API** | Migrations, domain, quote requests, analytics, validation, images, versioning | Agents · parallel |
-| **FE** | Angular delivery — see [Frontend Delivery Plan](../engineering/frontend-delivery.md) | Agents · parallel |
+| **FE** | Angular delivery — see [Frontend Delivery Plan](../../engineering/frontend-delivery.md) | Agents · parallel |
 | **PRD** | Cross-cutting quality: i18n parity, RTL, search relevance, SEO, analytics semantics, dashboard | Agents · parallel |
 | **DEM** | Social, SEO guides, launch kit, waitlist | Agents draft, human publishes |
 | **TRU** | Playbook, agreement, CGU, CNDP | Agents draft; Yassine and counsel decide |
@@ -53,7 +55,7 @@ Six run in parallel on agents. One runs serially on Yassine and sets the launch 
 
 # 4. 🗓️ Execution sequence
 
-*Cited elsewhere as §4.1 — same section. The pre-Aug-19 sequence is superseded and deleted; history in the *[*Decision Log*](../../decisions/)*.*
+*Cited elsewhere as §4.1 — same section. The pre-Aug-19 sequence is superseded and deleted; history in the *[*Decision Log*](../../../decisions/)*.*
 
 📊 The Notion Gantt was generated from this section and is not migrated (see decision 0002). If a timeline view is regenerated, it is generated from here.
 
@@ -211,7 +213,7 @@ One decision, on evidence, on one day. **Purely a supply decision** — with age
 | --- | --- |
 | Vendor recruitment is the permanent bottleneck — relationships don't scale with tooling | Concierge onboarding · referral chains · free-through-season pitch · critical path in every planning cycle |
 | Vendors respond slowly, undermining trust | Responsiveness is an emergent outcome of value: fast replies keep vendors visible, slow replies lose ranking. WhatsApp nudges, not legal reminders. Persistent non-response handled via Contrat Prestataire Arts. 8 and 9 |
-| Cultural or linguistic misstep in copy | Red lines · native-reviewer validation · [copy quality checklist](../brand/copy-quality-checklist.md) |
+| Cultural or linguistic misstep in copy | Red lines · native-reviewer validation · [copy quality checklist](../../brand/copy-quality-checklist.md) |
 | A competitor converts existing breadth to a verified model | Relationship depth and real-wedding evidence start now · quarterly competitive scan |
 
 ---

@@ -71,7 +71,7 @@ An open quote form is a spam vector aimed at vendors' WhatsApp; flooding a vendo
 - Security is launch-blocking.
 
 ## Load and failure behaviour
-- Load-test at 10× expected peak on search, vendor page and quote submission, photo-heavy, throttled mobile. Record p50 and p95.
+- Load-test at 10× expected peak on search, vendor page and the WhatsApp handoff, photo-heavy, throttled mobile. Record p50 and p95.
 - Failure behaviour matters more than the number: under overload, search degrades to cached results and the WhatsApp handoff link is always rendered (red line 26).
 - Image delivery is the likely first bottleneck: check CDN caching, responsive sizes and formats before optimising queries.
 - HikariCP: max 15, min idle 5, 30 s timeout, 30 min max lifetime, leak detection 60 s; metrics on the health endpoint.
@@ -89,7 +89,7 @@ Moroccan couples and vendors live on WhatsApp; a vendor replies there faster tha
 - Error tracking with alerts on new error types · structured JSON logs with a correlation ID (MDC).
 - CloudWatch alarms: ECS task count < 1 · ECS CPU or memory > 80% for 5 min · RDS connections > 50 · RDS CPU > 80% for 5 min · ALB 5xx > 5% for 5 min · ALB response time > 3 s for 5 min → Telegram within a minute.
 - AWS Budget alert from day one, $100/month threshold.
-- One dashboard: quote requests per day, zero-result search rate, p95, vendor page views.
+- One dashboard: WhatsApp clicks per day (quote requests once the contact-engagement epic ships), zero-result search rate, p95, vendor page views.
 - Monthly backup restore test. An untested backup is a hope.
 
 ## Scaling — priority order
@@ -110,7 +110,7 @@ Triggers are set after a baseline exists. Scale in this order: Redis caching →
 | Full integration and contract suite | Immediately post-launch |
 | Load tests in CI | Post-launch; pre-launch on demand |
 | On-demand UAT teardown | Post-launch cost measure |
-| Blue-green, distributed tracing, real pentest | Post-launch hardening ([northstar](../roadmap/northstar.md)) |
+| Blue-green, distributed tracing, real pentest | Post-launch hardening (list in the archived [northstar](../roadmap/archive/northstar.md); re-plan decides) |
 | Coverage tooling and gate | `T-ENG-27` |
 
 ## Cost

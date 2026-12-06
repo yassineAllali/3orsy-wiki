@@ -2,7 +2,7 @@
 
 Reference: tone words, UI-slot copy, vendor-side copy, marketing voice, the do-not-use list and search spelling variants. Ceremony nouns and cultural notes → [ceremony arc](../culture/ceremony-arc.md). **First pass, drafted from published Darija phrase sources, not yet validated by native reviewers** — final Arabic/Darija register is human-only. Source: Notion Voice Lexicon (Darija), last edited 2026-08-21 (migrated 2026-12-05). Arabic spellings are kept exactly as in the source.
 
-⚠️ Two known defects kept verbatim, not fixed: the AR examples for search results and the vendor reminder use Arabic-Indic digits (٢٣, ١٨), which red line 7 forbids; and this page spells negafa نݢافة while the red-line guidelines use نݣافة (open divergence D-06 — one spelling must be chosen and used identically in copy, category labels, font subset check and search index).
+Negafa is written **نكافة** in Arabic everywhere; other spellings are search synonyms only ([decision 0056](../../decisions/0056-negafa-arabic-spelling-plain-kaf.md)). French copy puts a space before `! ? : ;` (narrow non-breaking in the app, [decision 0057](../../decisions/0057-tagline-and-french-punctuation.md)).
 
 ## Read this first
 1. **Darija is seasoning, not a third language.** No Darija locale. AR build: Darija in Arabic script where natural, budget one phrase. FR build: one or two Darija words per screen, Latin script, italicised.
@@ -46,7 +46,7 @@ Register key: ✅ safe as system copy · ⚠️ context-dependent · ⛔ never i
 ## Copy by UI slot (drafts to react to)
 - **Landing:** FR *Mabrouk !* Votre mariage commence ici. · AR مبروك! عرسكم كيبدا من هنا — keep *Mabrouk* the first word a user reads.
 - **Onboarding:** FR *Marhba bikom.* Dites-nous où et quand — on s'occupe du reste. · AR مرحبا بيكم. قولو لينا فين وإمتى، وحنا نتكلفو بالباقي
-- **Search results:** plain, no Darija. FR 23 traiteurs vérifiés à Casablanca · AR ٢٣ طرايفي مؤكد فالدار البيضاء (⚠️ digits violate red line 7; count must be live, red line 2)
+- **Search results:** plain, no Darija. FR 23 traiteurs vérifiés à Casablanca · AR 23 طرايفي مؤكد فالدار البيضاء (count must be live, red line 2)
 - **Empty state:** FR Pas encore de prestataire ici — mais on grandit vite. Essayez une ville voisine ? · AR مازال ما عندناش هنا — ولكن كنكبرو بزربة. جرب مدينة قريبة؟ — never *mabrouk* here.
 - **Verified badge:** FR Vérifié par 3orsy · AR مؤكد من طرف عرسي — flat on purpose.
 - **Quote sent:** FR → `brand.quote-sent` in [brand strategy](brand-strategy.md) · AR صافي! المزودين ديالنا مختارين حتى على السرعة ديال الجواب — no hour count, no *inshallah*, no *mabrouk*.
@@ -62,10 +62,10 @@ Professional, singular, business tone, Darija almost absent.
 |---|---|---|
 | Vendor welcome | Bienvenue sur 3orsy | مرحبا بيك ف عرسي |
 | New request | Nouvelle demande de devis | طلب جديد |
-| Response-time reminder | Une demande attend votre réponse depuis 18h | كاين طلب كيتسنا جوابك من ١٨ ساعة |
+| Response-time reminder | Une demande attend votre réponse depuis 18h | كاين طلب كيتسنا جوابك من 18 ساعة |
 | Verified | Votre profil est vérifié | البروفيل ديالك مؤكد |
 
-The reminder is neutral and factual, never a favour asked (⚠️ AR digits; response-time reminders depend on the deferred measurement — [decision 0049](../../decisions/0049-contact-engagement-epic-deferred-responsiveness-philosophy.md)).
+The reminder is neutral and factual, never a favour asked. Not used at launch: it needs response-time measurement, which is deferred ([decision 0054](../../decisions/0054-response-time-measurement-stays-deferred.md)).
 
 ## Instagram / marketing voice
 Register loosens: *Allah ykammel b'lkhir* (vendor spotlight) · *Zwin bezzaf* (portfolio reaction) · *Nhar lkbir* (campaign framing) · *Tbarak Allah* (under a stunning photo). Full Darija sentences are fine here; in-product they are not.
@@ -83,14 +83,14 @@ Register loosens: *Allah ykammel b'lkhir* (vendor spotlight) · *Zwin bezzaf* (p
 | Darija in error messages | Warmth on failure reads as sarcasm |
 
 ## Native-reviewer validation (still owed)
-Three reviewers for spread — one Casablanca local, one diaspora (France or Belgium), one 45+. For every entry: cheesy? · too religious? · too familiar? · gender/number wrong? · regional? · generational? · **missing — what would you say here?** (the highest-value question). Then RTL and script QA: every AR string in RTL on a real device · Latin inside AR strings renders in bidi · Western numerals throughout · Cairo renders every character, including the negafa glyph.
+Three reviewers for spread — one Casablanca local, one diaspora (France or Belgium), one 45+. For every entry: cheesy? · too religious? · too familiar? · gender/number wrong? · regional? · generational? · **missing — what would you say here?** (the highest-value question). Then RTL and script QA: every AR string in RTL on a real device · Latin inside AR strings renders in bidi · Western numerals throughout · Cairo renders every character.
 
 ## Search synonym index
 A search requirement: every spelling indexed or phonetic diaspora searches return zero results (zero-result rate is a launch criterion).
 
 | Concept | Index all of |
 |---|---|
-| Negafa | negafa, nagafa, neggafa, négafa, نݢافة, نقافة |
+| Negafa | negafa, nagafa, neggafa, négafa, نكافة (primary), نݣافة, نݢافة, نقافة |
 | Caftan | caftan, kaftan, 9aftan, qaftan, قفطان, لقفطان |
 | Traiteur | traiteur, tarayfi, طرايفي, طاهي, تريتور |
 | Henné | henna, henné, l7enna, hanna, الحنة, حنة |

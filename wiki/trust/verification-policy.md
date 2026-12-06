@@ -17,7 +17,7 @@ A convincing social presence makes a vendor a **candidate**, never a listing: th
 ## Response-time signal
 **Not an obligation.** Response time is an internal quality signal, not a contractual obligation: no breach mechanism, no suspension ladder. Described as indicative in Contrat Prestataire Art. 5. A slow vendor faces reduced visibility, nothing else; the threat of suspension was removed deliberately ([decision 0037](../../decisions/0037-vendor-agreement-cgu-privacy-policy-amended.md)).
 
-**What is measured.** Elapsed wall-clock hours on real stored quote requests, from beta onward — never assumed. ⚠️ Response-time measurement (T-TRU-03) and quote persistence (T-API-03) were deferred on 2026-09-04 ([decision 0049](../../decisions/0049-contact-engagement-epic-deferred-responsiveness-philosophy.md)); this sentence predates that. Unresolved — see the migration PR.
+**What is measured.** Nothing at launch: response-time measurement (T-TRU-03) and stored quote requests (T-API-03) are deferred to the post-launch contact-engagement epic ([decision 0054](../../decisions/0054-response-time-measurement-stays-deferred.md)). When the epic ships, measurement is elapsed wall-clock hours on real stored requests — never assumed. Until then, responsiveness-based ranking is intent, not mechanism. ⚠️ Contrat Art. 5 and privacy policy §3 still say 3orsy measures response time — an open legal item for Yassine before the first vendor signs.
 
 **The clock** is wall-clock elapsed time. Ranking needs relative order, and nights and Sundays are common-mode; a business-hours clock would need a Ramadan rule and a moving-holiday source, and Ramadan 2027 falls inside the first paid season. Revisit post-launch only if vendors dispute the number.
 
@@ -30,7 +30,7 @@ A convincing social presence makes a vendor a **candidate**, never a listing: th
 **How it is written.** Flat and factual, both languages: never a favour asked, never a rule enforced. Never *inshallah* near a timing reference.
 
 ## Legal set
-[Contrat Prestataire](../legal/contrat-prestataire.md) · [CGU](../legal/cgu.md) · [Politique de confidentialité](../legal/politique-confidentialite.md) — production text (T-TRU-02), bilingual FR/AR, **Arabic controlling**. Drafted by agent from founder decisions; **no Moroccan counsel review yet** (deferred with named triggers → [northstar](../roadmap/northstar.md)). T-TRU-04 (CNDP position) still open; the privacy policy is drafted conservatively. Filing the CNDP declaration is a real-world action, not a drafting gap.
+[Contrat Prestataire](../legal/contrat-prestataire.md) · [CGU](../legal/cgu.md) · [Politique de confidentialité](../legal/politique-confidentialite.md) — production text (T-TRU-02), bilingual FR/AR, **Arabic controlling**. Drafted by agent from founder decisions; **no Moroccan counsel review yet** (deferred with named triggers, listed in the archived [northstar](../roadmap/archive/northstar.md)). T-TRU-04 (CNDP position) still open; the privacy policy is drafted conservatively. Filing the CNDP declaration is a real-world action, not a drafting gap.
 
 ## The supply machine
 Closing 80–100 vendors takes roughly 200 conversations — a system, not a to-do item.
@@ -50,6 +50,6 @@ CONCIERGE ONBOARDING → AGREEMENT SIGNED → LIVE → referral ask: two peers
 - A vendor who ignores their own Instagram DMs will ignore a couple. Qualify on responsiveness, not only portfolio.
 - Rejection rate is a health metric: a process that rejects nobody is not verifying.
 
-**Outreach kit (built once, used 200 times):** vendor pitch (FR + Darija) · WhatsApp follow-up · call script · objection handling ("combien ça coûte", "j'ai déjà Instagram", "c'est qui derrière", "et si personne ne me contacte") · public vendor FAQ (FR + AR) · three tutorial videos, ≤90 s, vertical, phone-shot, in Darija (phone-shot beats polished). All vendor-facing: professional, singular, respectful; no wedding warmth, no *mabrouk*. Build and tracking cards → SUP track in [launch cards](../roadmap/launch-cards.md).
+**Outreach kit (built once, used 200 times):** vendor pitch (FR + Darija) · WhatsApp follow-up · call script · objection handling ("combien ça coûte", "j'ai déjà Instagram", "c'est qui derrière", "et si personne ne me contacte") · public vendor FAQ (FR + AR) · three tutorial videos, ≤90 s, vertical, phone-shot, in Darija (phone-shot beats polished). All vendor-facing: professional, singular, respectful; no wedding warmth, no *mabrouk*. Build and tracking cards: SUP track in the archived [launch cards](../roadmap/archive/launch-cards.md); the re-plan decides what survives.
 
 **Conversion function.** Today the founder. Past ~100 vendors, a part-time person on Moroccan hours. The person doing conversion never does verification (red line 24).

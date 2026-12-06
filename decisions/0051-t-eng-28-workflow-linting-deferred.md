@@ -24,7 +24,7 @@ source: Notion Decision Log (migrated 2026-12-05)
 
 **Changed:**
 
-- [First Launch Roadmap](../wiki/roadmap/launch-plan.md) §4 W2 section — `013` marked as ⏸️ deferred · §5 T-ENG-28 card marked deferred with activation triggers · §9-W11 deferred list updated
+- [First Launch Roadmap](../wiki/roadmap/archive/launch-plan.md) §4 W2 section — `013` marked as ⏸️ deferred · §5 T-ENG-28 card marked deferred with activation triggers · §9-W11 deferred list updated
 - Jira KAN-93 — labeled `deferred` + `backlog`, due date cleared, deferral comment added
 
 **Not changed:** T-ENG-19 (baseline hardening) remains complete. CODEOWNERS protection (T-ENG-18) provides manual review gate on workflow changes.

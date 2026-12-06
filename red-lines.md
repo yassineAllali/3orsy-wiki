@@ -51,5 +51,5 @@
 - Signing anything or interpreting law
 - Testimonials and named-customer content
 - Final Arabic and Darija register judgements
-- The launch-scope checkpoint decision ([roadmap](wiki/roadmap/launch-plan.md))
+- Launch-scope decisions: launch date, cities, what enters or leaves launch scope
 - Changing a red line

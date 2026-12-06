@@ -1,6 +1,6 @@
 # Business model
 
-Reference + explanation: value exchange, revenue, phasing, free period, Fondateurs, couple services, tier levers. This page owns monetisation policy; [northstar](../roadmap/northstar.md) owns when it happens. Source: Notion Business Model, last edited 2026-08-21 (migrated 2026-12-05).
+Reference + explanation: value exchange, revenue, phasing, free period, Fondateurs, couple services, tier levers. This page owns monetisation policy; timing beyond the stated free-period dates belongs to the new plan (pending — [decision 0053](../../decisions/0053-launch-on-hold-plan-archived.md)). Source: Notion Business Model, last edited 2026-08-21 (migrated 2026-12-05).
 
 ## Value exchange
 | Couples — free, always | Vendors — paid eventually |

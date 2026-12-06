@@ -52,7 +52,7 @@ UAT holds generated seed data (~500 vendors, ~5,000 contact records); production
 ## Smoke suite
 One bash + curl script, duplicated in both repos; a CI check asserts byte-identity. No dependencies — runs in both pipelines and on a laptop.
 
-- **UAT (writes allowed):** everything below · category+city search returns results · quote form submits and the record lands (⚠️ quote persistence T-API-03 is deferred — [decision 0049](../../decisions/0049-contact-engagement-epic-deferred-responsiveness-philosophy.md); this assertion is unresolved) · WhatsApp link well-formed · vendor detail renders live data.
+- **UAT (writes allowed):** everything below · category+city search returns results · no quote-record assertion while quote persistence is deferred ([decision 0054](../../decisions/0054-response-time-measurement-stays-deferred.md)) · WhatsApp link well-formed · vendor detail renders live data.
 - **Prod (read-only, never writes):** homepage 200 in FR and AR · `dir="rtl"` in the emitted HTML on the AR route · a real vendor page renders API data · `/**` returns a genuine 404 · `POST /api/v1/quote-requests` with an empty body returns 400 (proves route, CORS and origin without writing).
 - Why read-only: a writing prod smoke would notify a real negafa about a wedding that doesn't exist.
 - **Every assertion must be demonstrably able to fail.** Break each one once. Two of the original six could not fail.
@@ -77,7 +77,7 @@ PR builds `cancel-in-progress: true`. Deploys queue and coalesce, **never cancel
 
 ## Alerting
 - Telegram interrupts, only these four: prod deploy succeeded · prod auto-rolled back · `integration` red · UAT unreachable. If a message produces no action, remove something.
-- Daily digest, 3 lines timed to a review block: prod deploys today with CalVer · anything red · quote requests yesterday. Sent by the backend (Spring scheduled task) so DB credentials stay inside the VPC; at two Fargate tasks the scheduler needs a lock. ⚠️ The digest card T-API-16 is deferred with the contact-engagement epic ([decision 0049](../../decisions/0049-contact-engagement-epic-deferred-responsiveness-philosophy.md)).
+- Daily digest (T-API-16): deferred with the contact-engagement epic ([decision 0054](../../decisions/0054-response-time-measurement-stays-deferred.md)). When built: 3 lines timed to a review block (prod deploys today with CalVer · anything red · contacts yesterday), sent by the backend so DB credentials stay inside the VPC; at two Fargate tasks the scheduler needs a lock.
 - `nightly.yml` = dependency audit and security scan only.
 
 ## Workflow inventory

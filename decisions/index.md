@@ -53,4 +53,10 @@ One line per decision, oldest first. Search before relitigating: `grep -ril <key
 - [0049 · 2026-09-04](0049-contact-engagement-epic-deferred-responsiveness-philosophy.md) Contact-engagement epic deferred; responsiveness philosophy settled; red line #26 reframed
 - [0050 · 2026-09-07](0050-t-eng-24-contract-check-deferred.md) T-ENG-24 Contract check deferred to backlog
 - [0051 · 2026-09-07](0051-t-eng-28-workflow-linting-deferred.md) T-ENG-28 Workflow linting deferred to backlog
-- [0052 · 2026-12-05](0052-notion-migration-choices.md) Notion migration — what moved where, and the calls made on the way — proposed
+- [0052 · 2026-12-05](0052-notion-migration-choices.md) Notion migration — what moved where, and the calls made on the way
+- [0053 · 2026-12-06](0053-launch-on-hold-plan-archived.md) Launch on hold, old plan archived, fresh plan pending
+- [0054 · 2026-12-06](0054-response-time-measurement-stays-deferred.md) Response-time measurement stays deferred; legal texts to be corrected before first signature
+- [0055 · 2026-12-06](0055-free-period-dates-kept.md) Free-period dates kept despite the launch delay
+- [0056 · 2026-12-06](0056-negafa-arabic-spelling-plain-kaf.md) Negafa in Arabic is نكافة (plain kaf)
+- [0057 · 2026-12-06](0057-tagline-and-french-punctuation.md) Tagline form and French punctuation spacing
+- [0058 · 2026-12-06](0058-published-legal-texts-are-source-of-truth.md) Published legal texts are the source of truth

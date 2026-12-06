@@ -20,7 +20,7 @@ A Moroccan wedding is **a season, not a day**: preparations can start a year out
 6. **The day after.** First meal as husband and wife at the groom's parents'; dates and milk. → Real but low-commercial; content, not a category.
 
 ## The negafa — the role you must not flatten
-The **negafa** (نݢافة, plural *negafat*) is the guardian of bridal tradition and the most important single vendor. She supplies and manages the whole wardrobe (all outfits, jewellery, headdresses), dresses the bride for every change, applies or oversees the henna, coordinates the amariya (the bearers are usually her team), runs the evening's timing, and advises the bride from the hammam to the end. She works with a team. Part artisan, part event coordinator, part culture-keeper.
+The **negafa** (نكافة, plural *negafat*) is the guardian of bridal tradition and the most important single vendor. She supplies and manages the whole wardrobe (all outfits, jewellery, headdresses), dresses the bride for every change, applies or oversees the henna, coordinates the amariya (the bearers are usually her team), runs the evening's timing, and advises the bride from the hammam to the end. She works with a team. Part artisan, part event coordinator, part culture-keeper.
 
 → 3orsy's **highest-differentiation category**: no Western taxonomy has an equivalent. Never translate it; never call her a wedding planner. **Resolved:** a vendor cannot list in both negafa and caftans/tenues — wardrobe is presented inside the one negafa listing. Amariya is a negafa add-on/line item, not a category.
 
@@ -69,7 +69,7 @@ A blend of Arab, Amazigh and Andalusian traditions, sharply regional — Fes, Ra
 | Adoul | العدول | Notaire (droit musulman) | |
 | Lhenna | الحنة | La cérémonie du henné | |
 | Zgharit | الزغاريت | Youyous | |
-| Negafa | نݢافة | *(no equivalent)* | Never translate |
+| Negafa | نكافة | *(no equivalent)* | Never translate |
 | Amariya / L3amariya | العمارية | Palanquin nuptial | |
 | La3roussa o la3ris | العروسة والعريس | Les mariés | |
 | Nhar lkbir | النهار الكبير | Le grand jour | Strongest phrase; reserve it |

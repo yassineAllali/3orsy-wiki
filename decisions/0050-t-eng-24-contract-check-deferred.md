@@ -22,7 +22,7 @@ source: Notion Decision Log (migrated 2026-12-05)
 
 **Changed:**
 
-- [First Launch Roadmap](../wiki/roadmap/launch-plan.md) §4 W3 section — `026` marked as deferred · §5 T-ENG-24 card marked deferred with rationale · §9-W11 deferred list updated · §13 launch criteria reworded to note deferral
+- [First Launch Roadmap](../wiki/roadmap/archive/launch-plan.md) §4 W3 section — `026` marked as deferred · §5 T-ENG-24 card marked deferred with rationale · §9-W11 deferred list updated · §13 launch criteria reworded to note deferral
 - Jira KAN-89 — labeled `deferred` + `backlog`, due date cleared, deferral comment added
 
 **Not changed:** T-API-15 (OpenAPI spec generation) remains in plan. The generated spec becomes the canonical contract reference; only the automated CI assertion is deferred.

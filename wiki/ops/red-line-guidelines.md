@@ -15,7 +15,7 @@ How-to: each [red line](../../red-lines.md) restated as an instruction an agent 
 
 ## Language (4–8)
 - **4** "Arabic is never secondary" does **not** mean "write Darija". Darija budget in AR: exactly one phrase, مبروك عليكم; a second means removing that one. Darija markers to self-check: كنـ · بزاف · دابا · مزيان · شي حاجة. In FR: one or two Darija words per screen, Latin script, italicised.
-- Exempt in both languages: ceremony and category nouns — negafa, amariya, takchita, l3ars, lhenna, dakka, melhfa. نݣافة is correct inside an MSA sentence.
+- Exempt in both languages: ceremony and category nouns — negafa, amariya, takchita, l3ars, lhenna, dakka, melhfa. نكافة is correct inside an MSA sentence ([decision 0056](../../decisions/0056-negafa-arabic-spelling-plain-kaf.md)).
 - **5** Banned strings everywhere: `inshallah`, `insha'allah`, `إن شاء الله`. Reads as "maybe" and contradicts the responsiveness vendors are selected for.
 - **6** Journey = one continuous use (search → vendor page → contact → confirmation). Never on a trivial action or a failure. Default plural *Mabrouk 3likom*; singular only vendor-side.
 - **7** Never Arabic-Indic digits (٠١٢٣٤٥٦٧٨٩) in shipped strings; never mix ٢٤ and 24.

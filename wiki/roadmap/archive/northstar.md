@@ -1,5 +1,7 @@
 # Northstar roadmap — post-launch to 2028
 
+> **Archived 2026-12-06 — not current.** Snapshot of the plan as it stood when work paused (last Notion edit 2026-09-07). Launch is on hold with no date and the 15 Sep checkpoint was never held ([decision 0053](../../../decisions/0053-launch-on-hold-plan-archived.md)). Reuse content only through the new plan.
+
 Explanation: direction and ordering logic after launch, so a later decision is made against stated intent. **Nothing here is committed, and nothing may be pulled into launch scope** (the freeze rule wins). P0–P3 markers carry over from the founding brainstorm; 🔺 = raised since. Source: Notion Northstar Roadmap, last edited 2026-08-20 (migrated 2026-12-05). Horizon dates assume the original launch date — see [launch plan](launch-plan.md).
 
 ## The northstar
@@ -54,7 +56,7 @@ One goal: reach June 2027 with real weddings that happened well, documented.
 - Considered and not built at launch, with triggers: Playwright visual regression (when "looks right" must be asserted) · two full stacks with separate ALBs (traffic or isolation) · build-once-promote-by-digest (byte identity) · digest as a scheduled ECS task (if it grows into reporting) · scheduler lock on the digest (second Fargate task) · reusable workflows (three or more repos) · SLSA provenance (a supply chain worth attesting).
 
 ## H2 — Monetise & deepen
-- **Vendor subscriptions** — the main revenue line; model, free period and tier levers → [business model](../business/business-model.md). Search ranking is never a paid feature.
+- **Vendor subscriptions** — the main revenue line; model, free period and tier levers → [business model](../../business/business-model.md). Search ranking is never a paid feature.
 - **Couple-side services** — consulting `P2` → `P1` with the consultant hire; reconciliation and the two conflicts → business model.
 - **Invitations and couple sites** `P3` — the only features in front of the guests (hundreds per wedding; the cheapest acquisition channel). Moroccan-native or not at all: bilingual with working RTL, zellige motifs, **multi-event invitations** (lhenna and l3ars have different guest lists). Default free.
 - **Coverage** driven by zero-result data; likely order Tanger · Fès · Agadir · Tétouan. A city opens only with real depth (density rule).

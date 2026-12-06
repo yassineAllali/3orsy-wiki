@@ -46,8 +46,8 @@ Register: professional, singular, respectful; no wedding warmth, no *mabrouk*. T
 **References**
 - Pouvez-vous me donner les coordonnées de deux mariés que vous avez servis dans les 12 derniers mois ?
 
-**Setting expectations — flat and factual**
-> « Sur 3orsy, on mesure le temps de réponse aux demandes de devis. Ce n'est pas une obligation contractuelle — c'est un signal de qualité : les prestataires qui répondent vite et de manière fiable sont mieux placés dans les résultats de recherche. En interne on vise environ 24 heures ouvrées. Est-ce que c'est réaliste pour vous ? »
+**Setting expectations — flat and factual** — ⚠️ *agent redraft 2026-12-06, pending Yassine's approval before use* ([decision 0054](../../decisions/0054-response-time-measurement-stays-deferred.md)): the previous line said « on mesure le temps de réponse », which is not true at launch.
+> « Sur 3orsy, la réactivité compte : les prestataires qui répondent vite et de manière fiable aux couples sont mieux placés dans les résultats de recherche. Ce n'est pas une obligation contractuelle. En interne, on vise une réponse sous environ 24 heures ouvrées. Est-ce que c'est réaliste pour vous ? »
 
 Never say « c'est dans le contrat » — Contrat Art. 5 states the opposite, and Arabic controls.
 
@@ -82,7 +82,7 @@ Reapplication after 3 months for `weak_social_presence`, `unresponsive_pre_verif
 **Grounds:** persistent failure to respond — grounded in Contrat **Art. 8** and **Art. 9**, never Art. 5 · a couple-reported incident confirmed on a follow-up call · portfolio fraud · misuse of the badge or listing status (implying exclusivity or a ranking that doesn't exist).
 
 **Process**
-- Non-response: reduced search ranking is automatic and comes first; the badge is never touched. Still unresponsive across three contacts in a rolling 60-day window → Yassine opens a remediation conversation. An internal threshold, never told to the vendor, not a contractual mechanism.
+- Non-response: reduced search ranking comes first (automatic once the contact-engagement epic ships; nothing measures it at launch — [decision 0054](../../decisions/0054-response-time-measurement-stays-deferred.md)); the badge is never touched. Still unresponsive across three contacts in a rolling 60-day window → Yassine opens a remediation conversation. An internal threshold, never told to the vendor, not a contractual mechanism.
 - Fraud or misrepresentation: one strike, no warning step.
 - Appeal: one reconsideration call within 14 days of a ban or rejection, heard by Yassine.
 

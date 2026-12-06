@@ -14,8 +14,8 @@ Checks
   gotchas    every bullet follows `- [YYYY-MM-DD] ... ([evidence](link))`
   log        every heading follows `## [YYYY-MM-DD] <type> | <summary>`
 
-Scope: fact checks (refs, unkeyed) skip raw/ (immutable sources), decisions/ and
-log.md (history may quote old values), and code spans/fences (examples).
+Scope: fact checks (refs, unkeyed) skip raw/ (immutable sources), decisions/, log.md and
+any */archive/ page (history may quote old or retired values), and code spans/fences (examples).
 """
 import re
 import sys
@@ -99,7 +99,7 @@ def load_facts():
 
 def fact_scope(p):
     r = rel(p)
-    return not (r.startswith("raw/") or r.startswith("decisions/") or r == "log.md")
+    return not (r.startswith("raw/") or r.startswith("decisions/") or r == "log.md" or "/archive/" in r)
 
 
 def check_refs_and_unkeyed(facts):

@@ -38,9 +38,8 @@
 - [Red-line guidelines](wiki/ops/red-line-guidelines.md) — each red line as an instruction; enforcement
 
 ## Roadmap (status lives in Jira KAN)
-- [Launch plan](wiki/roadmap/launch-plan.md) — thesis, tracks, sequence, checkpoint, launch criteria, risks
-- [Launch cards](wiki/roadmap/launch-cards.md) — card bodies by track
-- [Northstar](wiki/roadmap/northstar.md) — post-launch horizons H1–H3
+- No current plan — launch on hold, re-plan pending ([decision 0053](decisions/0053-launch-on-hold-plan-archived.md))
+- Archive (history, not current): [launch plan](wiki/roadmap/archive/launch-plan.md) · [launch cards](wiki/roadmap/archive/launch-cards.md) · [northstar](wiki/roadmap/archive/northstar.md)
 
 ## Gotchas
 - [Engineering](gotchas/engineering.md) · [Wiki maintenance](gotchas/wiki.md)

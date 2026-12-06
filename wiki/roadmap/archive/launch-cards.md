@@ -1,6 +1,8 @@
 # First launch cards
 
-Reference: one section per task card, by track. Status lives in Jira KAN (`jql: text ~ "T-ENG-01"`); deferrals ⏸️ are scope decisions and stay here. Card format → [agent operating spec](../ops/agent-operating-spec.md). Source: Notion First Launch Roadmap §5–§11 (migrated 2026-12-05).
+> **Archived 2026-12-06 — not current.** Snapshot of the plan as it stood when work paused (last Notion edit 2026-09-07). Launch is on hold with no date and the 15 Sep checkpoint was never held ([decision 0053](../../../decisions/0053-launch-on-hold-plan-archived.md)). Reuse content only through the new plan.
+
+Reference: one section per task card, by track. Status lives in Jira KAN (`jql: text ~ "T-ENG-01"`); deferrals ⏸️ are scope decisions and stay here. Card format → [agent operating spec](../../ops/agent-operating-spec.md). Source: Notion First Launch Roadmap §5–§11 (migrated 2026-12-05).
 
 # 5. Engineering & Infra — `ENG`
 
@@ -72,7 +74,7 @@ Reference: one section per task card, by track. Status lives in Jira KAN (`jql: 
 
 ## T-ENG-19 · `ci.yml`, one per repo (supersedes `T-ENG-02`)
 
-- KAN-84 · `auto` · full design: [CI/CD Specification](../engineering/ci-cd.md)
+- KAN-84 · `auto` · full design: [CI/CD Specification](../../engineering/ci-cd.md)
 - **Delivered**: 4-job CI pipeline for API repository merged in PR #14 · All checks passing on integration branch
 - **02A (`3orsy-ui`):** Angular lint, type-check, unit tests, build in both locales, FR/AR key parity, build-then-serve-then-curl assertions, **contract check against the API's generated OpenAPI spec**
 - **02B (`3orsy-api`):** Maven compile, unit tests, **migration-compatibility proof**, generate + commit the OpenAPI spec, dependency audit, `head_ref == integration` check on PRs into `main`
@@ -130,7 +132,7 @@ Reference: one section per task card, by track. Status lives in Jira KAN (`jql: 
 
 ## T-ENG-05 · Red-line guidelines for agents
 
-- **Delivered:** [Red-Line Guidelines for Agents](../ops/red-line-guidelines.md) · `PROMPT.md` at repo root still to do (text ready in that page §7)
+- **Delivered:** [Red-Line Guidelines for Agents](../../ops/red-line-guidelines.md) · `PROMPT.md` at repo root still to do (text ready in that page §7)
 - **Guideline-only, zero automated enforcement**, for every rule — avoids pattern-matchers against free-form bilingual copy. Mechanize a rule only once it's actually violated (#28)
 - **Still hard-enforced elsewhere:** FR/AR key parity (`T-ENG-19`) · sourced ≠ listed (`T-ENG-06`, DB constraint) · ranking never for sale (API schema) · UAT never contacts humans (`T-ENG-01`) · quote never silently dropped (`T-API-03`, `T-ENG-10`)
 
@@ -231,7 +233,7 @@ Granular checklists live on the Jira cards.
 
 # 7. Frontend — `FE`
 
-Architecture, conventions and the full card set: [Frontend Delivery Plan](../engineering/frontend-delivery.md). **15 cards** (8 original + 7 added Aug 17) plus 7 gap cards from the Aug 19 audit.
+Architecture, conventions and the full card set: [Frontend Delivery Plan](../../engineering/frontend-delivery.md). **15 cards** (8 original + 7 added Aug 17) plus 7 gap cards from the Aug 19 audit.
 
 **Settled:** Angular · Vercel · two environments · FR + MSA with tested RTL · mobile-first · every Bible §14 rule touching rendered copy · the MoSCoW freeze (Bible §6.3) · **AWS Paris (eu-west-3)** for the backend, closest to the diaspora audience.
 

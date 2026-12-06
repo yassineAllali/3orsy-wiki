@@ -50,6 +50,6 @@ _Partially reverses D-3 in [0034](0034-the-api-backlog-merge.md) (T-API-03 eleva
 - New framing is what 3orsy can guarantee: the couple always sees a working way to reach the vendor.
 - Hard-enforcement owner: smoke suite (T-ENG-22), not T-API-03.
 
-**Propagated to:** [Red-Line Guidelines for Agents](../wiki/ops/red-line-guidelines.md) §2.6 #26 · [3orsy Bible](../red-lines.md) §14 #26 and §6.5 · [First Launch Roadmap](../wiki/roadmap/launch-plan.md) §13 launch criterion · Jira KAN-48, KAN-31, KAN-77, KAN-27 (due dates cleared)
+**Propagated to:** [Red-Line Guidelines for Agents](../wiki/ops/red-line-guidelines.md) §2.6 #26 · [3orsy Bible](../red-lines.md) §14 #26 and §6.5 · [First Launch Roadmap](../wiki/roadmap/archive/launch-plan.md) §13 launch criterion · Jira KAN-48, KAN-31, KAN-77, KAN-27 (due dates cleared)
 
 **Not changed:** Contrat Prestataire Art. 5 (non-contractual responsiveness signal) and Arts. 8/9 (persistent non-response as grounds for suspension) — both valid and unchanged.

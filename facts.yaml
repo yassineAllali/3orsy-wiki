@@ -21,24 +21,24 @@ product.cities:
   status: active
 roadmap.launch-date:
   value: "~1 November 2026"
-  page: wiki/roadmap/launch-plan.md
+  page: wiki/roadmap/archive/launch-plan.md
   notion_key: RM.date.launch
-  status: active
+  status: retired  # plan archived 2026-12-06, decision 0053
 roadmap.freeze-date:
   value: "4 October 2026"
-  page: wiki/roadmap/launch-plan.md
+  page: wiki/roadmap/archive/launch-plan.md
   notion_key: RM.date.freeze
-  status: active
+  status: retired  # plan archived 2026-12-06, decision 0053
 roadmap.checkpoint-date:
   value: "15 September 2026"
-  page: wiki/roadmap/launch-plan.md
+  page: wiki/roadmap/archive/launch-plan.md
   notion_key: RM.date.checkpoint
-  status: active
+  status: retired  # plan archived 2026-12-06, decision 0053
 roadmap.day1-vendor-target:
   value: "80–100 verified vendors"
-  page: wiki/roadmap/launch-plan.md
+  page: wiki/roadmap/archive/launch-plan.md
   notion_key: RM.bar.day-1
-  status: active
+  status: retired  # plan archived 2026-12-06, decision 0053
 engineering.aws-region:
   value: "eu-west-3 (Paris)"
   page: wiki/engineering/standards.md
@@ -80,7 +80,7 @@ legal.retention-technical:
   notion_key: PC.retention.technical
   status: active
 brand.tagline:
-  value: "Mabrouk! Votre mariage commence ici."
+  value: "Mabrouk ! Votre mariage commence ici."
   page: wiki/brand/brand-strategy.md
   notion_key: BRD.copy.tagline
   status: active
