@@ -65,3 +65,4 @@ One line per decision, oldest first. Search before relitigating: `grep -ril <key
 - [0061 · 2026-12-06](0061-frontend-i18n-strings-ts.md) Frontend i18n stays on the hand-rolled strings.ts
 - [0062 · 2026-12-06](0062-arabic-ui-copy-msa-no-shadda.md) Arabic UI copy is MSA without shaddas
 - [0063 · 2026-12-06](0063-voice-and-culture-revision-direction.md) Voice and culture material to be revised; Darija direction
+- [0064 · 2026-12-06](0064-agent-posture.md) Agent posture block, always loaded

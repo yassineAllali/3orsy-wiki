@@ -21,3 +21,6 @@ Grilled with Yassine before merge. Old plan, cards and northstar archived; date 
 
 ## [2026-12-06] decision | 0059–0063 from the stale 3orsy-ui branch and AR copy review
 Price display, login-based approval, strings.ts kept; AR UI copy MSA without shaddas; voice and culture material flagged for revision (Darija direction recorded, red line 4 unchanged).
+
+## [2026-12-06] decision | 0064 agent posture block added to CLAUDE.md
+Karpathy-inspired posture for all agents, all work: never guess, one question at a time, push back, simplest thing, surgical changes, verifiable goals, report own calls.

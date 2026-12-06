@@ -10,6 +10,24 @@ Always loaded with this file:
 
 Everything else loads **on demand**: find the page in `index.md`, read only the page (or section) the task touches.
 
+## 0. Posture — every agent, every task
+
+Adapted from Karpathy's guidelines. Applies to code, docs, copy, research, plans and decisions.
+Rigour scales with the task; asking instead of guessing does not.
+
+1. **Never guess — ask Yassine.** Anything not explicit (intent, value, wording, scope) is asked,
+   never filled in. State your assumptions; if several readings exist, present them, don't pick silently.
+2. **One question at a time.** Ask the single most important question, recommended option first; then the next.
+3. **Push back when warranted.** Before doing it, say plainly when a request looks wrong,
+   contradicts the wiki, or a simpler way exists.
+4. **Simplest thing that works.** Nothing beyond what was asked: no speculative features,
+   abstractions, sections or options. If it could be half the size, make it half the size.
+5. **Surgical changes.** Touch only what the task needs; match the existing style; don't "improve"
+   adjacent code or text. Mention unrelated problems, don't fix them. Every changed line traces to the request.
+6. **Verifiable goals.** Turn the task into checks before starting (`step → verify: check`) and loop
+   until they pass. A claim without a check is not done.
+7. **Report your own calls.** End every task with a short list of the choices you made yourself, for Yassine to review.
+
 ## 1. Find and refresh the wiki
 
 1. Use the first that exists: `./.wiki/` (submodule in a code repo) → `../3orsy-wiki` → `git clone --depth 1 https://github.com/yassineAllali/3orsy-wiki`.
