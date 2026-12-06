@@ -30,3 +30,5 @@ Karpathy-inspired posture for all agents, all work: never guess, one question at
 ## [2026-12-06] harvest | RDS found running while hibernated; auto-stop rule fixed to RDS-EVENT-0154 (run by Yassine), guard unproven
 
 ## [2026-12-06] decision | One skill, 3orsy-wiki; content skills retired (decision 0066)
+
+## [2026-12-06] decision | Testing direction: all code, TDD strategy to be defined (decision 0067)
