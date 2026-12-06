@@ -18,3 +18,6 @@ scripts/lint (facts, refs, unkeyed, links, budget, decisions, index, gotchas, lo
 
 ## [2026-12-06] decision | Review after pause: launch on hold, plan archived, 0053–0058
 Grilled with Yassine before merge. Old plan, cards and northstar archived; date facts retired; response-time deferral kept and pages corrected; negafa = نكافة; tagline and French punctuation rule; published legal texts are truth (Notion drafts compared, differences listed); Contrat verified by second transcription.
+
+## [2026-12-06] decision | 0059–0063 from the stale 3orsy-ui branch and AR copy review
+Price display, login-based approval, strings.ts kept; AR UI copy MSA without shaddas; voice and culture material flagged for revision (Darija direction recorded, red line 4 unchanged).

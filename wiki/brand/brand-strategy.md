@@ -1,5 +1,7 @@
 # Brand strategy
 
+> ⚠️ **Draft pending revision** ([decision 0063](../../decisions/0063-voice-and-culture-revision-direction.md)): generated with guesswork; to be revised with native review. Flag uncertainty rather than extrapolate.
+
 Reference + explanation: personality, values, messaging, register by moment, visual identity. Phrase-level vocabulary → [voice lexicon](voice-lexicon.md). This page owns the exact wording of the response-time copy strings. Source: Notion Brand Strategy, last edited 2026-08-21 (migrated 2026-12-05). The `3orsy-identity` skill carries the working version of this for copy tasks.
 
 ## Personality

@@ -1,5 +1,7 @@
 # Wedding culture — the ceremony arc
 
+> ⚠️ **Draft pending revision** ([decision 0063](../../decisions/0063-voice-and-culture-revision-direction.md)): generated with guesswork; to be revised with native review. Flag uncertainty rather than extrapolate.
+
 Explanation + reference for anyone building or writing 3orsy; every section ends with what it means for the product. The `moroccan-wedding-vibe` skill carries the working version. Source: Notion Wedding Culture Reference, last edited 2026-08-20 (migrated 2026-12-05). Arabic spellings kept exactly as in the source.
 
 **Source caveat:** almost every English-language source is a tourism blog written for outsiders — accurate on the broad arc, unreliable on regional detail, on which customs are still practised, and on how urban couples in 2026 do this. Treat everything here as a scaffold to be corrected by Moroccan reviewers (`confirm with vendors`).

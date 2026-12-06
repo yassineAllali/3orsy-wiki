@@ -24,6 +24,10 @@ Reference. Undecided items, each with its default. When one is decided: write a 
 - `3orsy-ui` still ships نݣافة and نقافة alongside نكافة → use نكافة only ([decision 0056](../../decisions/0056-negafa-arabic-spelling-plain-kaf.md)).
 - French strings without a space before `! ? : ;` → apply the rule ([decision 0057](../../decisions/0057-tagline-and-french-punctuation.md)).
 
+## Voice and culture revision ([decision 0063](../../decisions/0063-voice-and-culture-revision-direction.md))
+- Revise the voice lexicon, culture reference, brand voice and 3orsy skills: Darija for marketing and for warmth on the site, never so much that it loses professionalism and elegance. Native review required.
+- Red line 4 (one Darija phrase, newly-engaged moment) vs current drafts placing it on booking-confirmed — settle in that revision.
+
 ## Culture and voice
 - Open cultural questions → [wedding culture](../culture/ceremony-arc.md).
 - Native-reviewer validation of the voice lexicon is still owed.
