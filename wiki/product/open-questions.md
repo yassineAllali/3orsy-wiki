@@ -20,6 +20,13 @@ Reference. Undecided items, each with its default. When one is decided: write a 
 
 - **Published CGU and privacy policy carry no version stamp, and the privacy policy does not name the data controller** (the Notion drafts did: « Responsable du traitement : 3orsy »). Decide whether to restore them on the site. `confirm with counsel`
 
+## Infrastructure
+Not deployed as of 2026-12-06 ([infrastructure](../engineering/infrastructure.md#not-deployed)); scheduled by the re-plan ([decision 0053](../../decisions/0053-launch-on-hold-plan-archived.md)). Launch-blocking: the first two.
+- **Alerting** — no alarms, SNS or Telegram Lambda. Default: build the [standards](../engineering/standards.md#observability-and-backups) alarm set before go-live.
+- **Database access** — ECS Exec off, no bastion. Default: none until a method is decided.
+- **ECR lifecycle policy** — none. Default: keep-10 excluding `prod-current`/`uat-current` ([CI/CD](../engineering/ci-cd.md#versioning)).
+- **AWS Budget alert** — none. Default: $100/month ([standards](../engineering/standards.md#observability-and-backups)).
+
 ## Code tasks from wiki decisions (need Jira cards)
 - `3orsy-ui` still ships نݣافة and نقافة alongside نكافة → use نكافة only ([decision 0056](../../decisions/0056-negafa-arabic-spelling-plain-kaf.md)).
 - French strings without a space before `! ? : ;` → apply the rule ([decision 0057](../../decisions/0057-tagline-and-french-punctuation.md)).

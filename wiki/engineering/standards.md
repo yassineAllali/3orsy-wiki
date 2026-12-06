@@ -40,7 +40,7 @@ The generated OpenAPI spec is the contract. All user-facing entities carry FR/AR
 
 ## Pipeline (only what CI/CD does not cover)
 - Rolling deployment on ECS with a 30-second graceful shutdown.
-- Health probes: `/actuator/health/liveness` for the ECS container check · `/actuator/health/readiness` (includes DB) for the ALB target group.
+- Health probes: `/actuator/health/readiness` (includes DB) for both the ECS container check and the ALB target group; `/actuator/health/liveness` is exposed but unused.
 - FR/AR key parity is a permanent build gate.
 
 ## Testing
@@ -114,4 +114,4 @@ Triggers are set after a baseline exists. Scale in this order: Redis caching →
 | Coverage tooling and gate | `T-ENG-27` |
 
 ## Cost
-{engineering.monthly-cost: ~$50–80/month} at launch: Vercel $0–20 · ECS ~$10–15 · RDS ~$15 · ALB ~$20 · S3/CloudFront ~$5–10. Two environments share one ALB, so UAT adds ~$15–20 rather than ~$35–40. Infrastructure can be hibernated (ECS 0/0, RDS stopped) when not developing ([decision 0044](../../decisions/0044-t-eng-01-aws-infrastructure-complete.md)).
+Current estimate and breakdown → [infrastructure](infrastructure.md#cost). Two environments share one ALB, so UAT costs less than a second stack. Infrastructure can be hibernated when not developing ([decision 0044](../../decisions/0044-t-eng-01-aws-infrastructure-complete.md)).

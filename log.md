@@ -24,3 +24,5 @@ Price display, login-based approval, strings.ts kept; AR UI copy MSA without sha
 
 ## [2026-12-06] decision | 0064 agent posture block added to CLAUDE.md
 Karpathy-inspired posture for all agents, all work: never guess, one question at a time, push back, simplest thing, surgical changes, verifiable goals, report own calls.
+
+## [2026-12-06] decision | Infrastructure docs consolidated into the wiki, verified against live AWS (decision 0065)
