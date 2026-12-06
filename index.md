@@ -47,4 +47,4 @@
 - [Engineering](gotchas/engineering.md) · [Wiki maintenance](gotchas/wiki.md)
 
 ## Skills
-_(Phase 4)_
+- [3orsy-wiki](skills/3orsy-wiki/SKILL.md) — gets any session to a current wiki and its rules

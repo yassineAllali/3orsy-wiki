@@ -67,3 +67,4 @@ One line per decision, oldest first. Search before relitigating: `grep -ril <key
 - [0063 · 2026-12-06](0063-voice-and-culture-revision-direction.md) Voice and culture material to be revised; Darija direction
 - [0064 · 2026-12-06](0064-agent-posture.md) Agent posture block, always loaded
 - [0065 · 2026-12-06](0065-infrastructure-docs-move-to-wiki.md) Infrastructure docs move to the wiki, verified against live AWS, names only
+- [0066 · 2026-12-06](0066-one-skill-3orsy-wiki.md) One wiki skill, 3orsy-wiki; content skills retired
