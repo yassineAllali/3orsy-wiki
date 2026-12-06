@@ -32,3 +32,5 @@ Karpathy-inspired posture for all agents, all work: never guess, one question at
 ## [2026-12-06] decision | One skill, 3orsy-wiki; content skills retired (decision 0066)
 
 ## [2026-12-06] decision | Testing direction: all code, TDD strategy to be defined (decision 0067)
+
+## [2026-12-06] decision | OpenAPI spec served live, never committed (decision 0068)

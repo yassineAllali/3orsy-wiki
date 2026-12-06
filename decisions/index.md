@@ -69,3 +69,4 @@ One line per decision, oldest first. Search before relitigating: `grep -ril <key
 - [0065 · 2026-12-06](0065-infrastructure-docs-move-to-wiki.md) Infrastructure docs move to the wiki, verified against live AWS, names only
 - [0066 · 2026-12-06](0066-one-skill-3orsy-wiki.md) One wiki skill, 3orsy-wiki; content skills retired
 - [0067 · 2026-12-06](0067-testing-direction-all-code-tdd.md) Testing direction: all code, solid tests, TDD strategy to be defined
+- [0068 · 2026-12-06](0068-openapi-spec-served-live-never-committed.md) OpenAPI spec is served live, never committed

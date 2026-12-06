@@ -58,7 +58,7 @@ One bash + curl script, duplicated in both repos; a CI check asserts byte-identi
 - **Every assertion must be demonstrably able to fail.** Break each one once. Two of the original six could not fail.
 
 ## Cross-repo contract
-API-first: the API stays compatible with the currently deployed frontend — additive first, old shape retained until the frontend moves, removal in a later release. The backend generates its OpenAPI spec from live controllers and commits it; `API_USAGE.yaml` is retired. The frontend CI check against it (T-ENG-24) is deferred to backlog ([decision 0050](../../decisions/0050-t-eng-24-contract-check-deferred.md)).
+API-first: the API stays compatible with the currently deployed frontend — additive first, old shape retained until the frontend moves, removal in a later release. The OpenAPI spec is generated from the live controllers and served at `/api-docs`; it is never committed ([decision 0068](../../decisions/0068-openapi-spec-served-live-never-committed.md)). `API_USAGE.yaml` is retired. The frontend CI check against it (T-ENG-24) is deferred to backlog ([decision 0050](../../decisions/0050-t-eng-24-contract-check-deferred.md)); when built, CI generates the spec at build time.
 
 ## Concurrency
 PR builds `cancel-in-progress: true`. Deploys queue and coalesce, **never cancel** (mid-migration is the worst moment). Groups `deploy-uat-<repo>`, `deploy-prod-<repo>`.
