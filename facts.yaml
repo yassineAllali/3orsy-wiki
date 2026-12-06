@@ -45,8 +45,8 @@ engineering.aws-region:
   notion_key: ENG.region
   status: active
 engineering.monthly-cost:
-  value: "~$50–80/month"
-  page: wiki/engineering/standards.md
+  value: "~$73/month"
+  page: wiki/engineering/infrastructure.md
   notion_key: ENG.cost
   status: active
 pricing.paid-start:

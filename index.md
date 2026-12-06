@@ -32,10 +32,12 @@
 - [Standards](wiki/engineering/standards.md) — stack, environments, security, load, observability, deferrals, cost
 - [CI/CD](wiki/engineering/ci-cd.md) — branching, migrations, deploy, smoke suite (wins on pipeline)
 - [Frontend delivery](wiki/engineering/frontend-delivery.md) — SSG, SEO, CSP, performance, FE cards
+- [Infrastructure](wiki/engineering/infrastructure.md) — what is deployed on AWS (verified), cost, gaps
 
 ## Ops
 - [Agent operating spec](wiki/ops/agent-operating-spec.md) — card format, gates, completion rule
 - [Red-line guidelines](wiki/ops/red-line-guidelines.md) — each red line as an instruction; enforcement
+- [Infrastructure runbook](wiki/ops/infrastructure-runbook.md) — hibernate, restore, logs, rollback, rebuild
 
 ## Roadmap (status lives in Jira KAN)
 - No current plan — launch on hold, re-plan pending ([decision 0053](decisions/0053-launch-on-hold-plan-archived.md))
