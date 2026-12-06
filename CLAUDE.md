@@ -53,7 +53,7 @@ Domains: `product` · `business` · `brand` · `culture` · `trust` · `engineer
 - English. French/Arabic only for quoted copy, lexicon and legal originals.
 - Edit in place. No "correction" or "amendment" blocks; history lives in git and `decisions/`.
 - Relative markdown links (`[Pricing](../business/pricing.md)`), never `[[wikilinks]]`. Cite sections by heading name, not number.
-- New page → add one line to `index.md` in the same commit.
+- New page → one line in `index.md`; new decision → one line in `decisions/index.md`; same commit.
 - Write tiers: **direct commit** for `log.md`, `gotchas/`, new `decisions/`, wiki prose. **PR** for `facts.yaml`, `red-lines.md`, `raw/`, `wiki/legal/`.
 - Always-loaded set (this file + brief + red lines + index) must stay ≤ 4,000 tokens. Move detail out, never squeeze it in.
 

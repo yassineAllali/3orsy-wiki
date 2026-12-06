@@ -12,3 +12,9 @@ CLAUDE.md, brief and red-lines stubs, index, facts.yaml schema, decision templat
 
 ## [2026-12-05] setup | Phase 2 lint and CI
 scripts/lint (facts, refs, unkeyed, links, budget, decisions, index, gotchas, log), scripts/test_lint.py proving each check fails, GitHub Action incl. PR-only protected paths.
+
+## [2026-12-05] migrate | Notion → wiki, one pass
+20 content pages migrated into wiki/, 50 Notion decisions into decisions/0002–0051, legal texts into raw/legal/, 18 keyed facts. Choices in [0052](decisions/0052-notion-migration-choices.md); 23 conflicts listed in the migration PR, none resolved.
+
+## [2026-12-06] decision | Review after pause: launch on hold, plan archived, 0053–0058
+Grilled with Yassine before merge. Old plan, cards and northstar archived; date facts retired; response-time deferral kept and pages corrected; negafa = نكافة; tagline and French punctuation rule; published legal texts are truth (Notion drafts compared, differences listed); Contrat verified by second transcription.

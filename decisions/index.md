@@ -1,0 +1,62 @@
+# Decisions — index
+
+One line per decision, oldest first. Search before relitigating: `grep -ril <keyword> decisions/`. New decision → copy [_template.md](_template.md), next free number, one line here.
+
+- [0001 · 2026-12-05](0001-wiki-as-single-source-of-truth.md) Move 3orsy knowledge from Notion to a git markdown wiki
+- [0002 · 2026-07-01](0002-curated-marketplace-not-a-directory.md) Curated marketplace, not a directory
+- [0003 · 2026-07-01](0003-free-for-couples-permanently-vendor-subscriptions.md) Free for couples permanently; vendor subscriptions in Phase 3
+- [0004 · 2026-07-01](0004-no-commission-no-payment-processing-direct.md) No commission, no payment processing — direct contact
+- [0005 · 2026-07-01](0005-launch-cities-casablanca-rabat-marrakech.md) Launch cities: Casablanca, Rabat, Marrakech
+- [0006 · 2026-07-01](0006-density-over-breadth-cut-cities-before.md) Density over breadth — cut cities before diluting
+- [0007 · 2026-07-01](0007-target-launch-nov-1.md) Target launch ~Nov 1
+- [0008 · 2026-07-01](0008-concierge-onboarding-3orsy-builds-vendor-pages.md) Concierge onboarding — 3orsy builds vendor pages
+- [0009 · 2026-07-01](0009-whatsapp-handoff-no-in-app-chat.md) WhatsApp handoff, no in-app chat
+- [0010 · 2026-07-01](0010-seven-core-categories-negafa-never-translated.md) Seven core categories; negafa never translated
+- [0011 · 2026-08-01](0011-arabic-build-is-msa-darija-budget.md) Arabic build is MSA; Darija budget = one phrase
+- [0012 · 2026-08-01](0012-western-numerals-globally.md) Western numerals (123) globally
+- [0013 · 2026-08-01](0013-no-hardcoded-vendor-city-counts-in.md) No hardcoded vendor/city counts in copy
+- [0014 · 2026-08-01](0014-no-fabricated-reviews-ever.md) No fabricated reviews, ever
+- [0015 · 2026-08-01](0015-content-seed-restructured-around-the-real.md) Content seed restructured around the real ceremony arc
+- [0016 · 2026-08-14](0016-a-sourced-record-is-a-lead.md) A sourced record is a lead, never a listing
+- [0017 · 2026-08-14](0017-ranking-is-never-for-sale-in.md) Ranking is never for sale, in any tier or privilege
+- [0018 · 2026-08-14](0018-marketplace-access-free-for-couples-forever.md) Marketplace access free for couples forever; paid consulting is a separate service, never gated access
+- [0019 · 2026-08-14](0019-launch-infra-is-boring-and-automated.md) Launch infra is 'boring and automated', not bulletproof
+- [0020 · 2026-08-14](0020-manual-approval-gate-on-production-deploys.md) Manual approval gate on production deploys, permanently
+- [0021 · 2026-08-14](0021-free-for-vendors-through-the-first.md) Free for vendors through the first full wedding season (~Sept 2027), stated as a date
+- [0022 · 2026-08-14](0022-fondateur-privilege-is-price-lock-badge.md) 'Fondateur' privilege is price lock + badge, never ranking or SLA exemption
+- [0023 · 2026-08-14](0023-september-15-scope-checkpoint-with-a.md) September 15 scope checkpoint with a written cut rule
+- [0024 · 2026-08-14](0024-never-slip-the-launch-date-to.md) Never slip the launch date to preserve the vendor count
+- [0025 · 2026-08-14](0025-competition-section-rewritten-direct-moroccan-competitors.md) Competition section rewritten — direct Moroccan competitors exist
+- [0026 · 2026-08-14](0026-wedding-consultant-hire-raised-from-p3.md) Wedding consultant hire raised from P3 to H1
+- [0027 · 2026-08-14](0027-the-team-is-one-founder-plus.md) The team is one founder plus AI agents
+- [0028 · 2026-08-14](0028-red-lines-become-ci-checks-built.md) Red lines become CI checks (`npm run redlines`), built before other agent work — superseded
+- [0029 · 2026-08-14](0029-prospect-listing-separation-enforced-by-database.md) Prospect/listing separation enforced by database constraint, not code review
+- [0030 · 2026-08-14](0030-a-human-only-list-exists-verification.md) A human-only list exists — verification, vendor contact, publishing, signing, testimonials, Arabic register, red-line changes
+- [0031 · 2026-08-14](0031-marketing-hire-scoped-to-distribution-and.md) Marketing hire scoped to distribution and relationships, not content production
+- [0032 · 2026-08-14](0032-bible-11-and-13-collapsed-to.md) Bible §11 and §13 collapsed to pointers
+- [0033 · 2026-08-14](0033-the-bible-split-into-themed-pages.md) The Bible split into themed pages — brand strategy, business model, competitive landscape, trust & verification, engineering standards, copy checklist, decision log
+- [0034 · 2026-08-15](0034-the-api-backlog-merge.md) The API backlog merge (Bible v4.0, Roadmap v4.0)
+- [0035 · 2026-08-15](0035-verification-playbook-approved.md) Verification Playbook approved (T-TRU-01 closed)
+- [0036 · 2026-08-15](0036-vendor-agreement-cgu-privacy-policy-approved.md) Vendor Agreement, CGU & Privacy Policy approved (T-TRU-02 closed)
+- [0037 · 2026-08-15](0037-vendor-agreement-cgu-privacy-policy-amended.md) Vendor Agreement, CGU & Privacy Policy amended (entity name + SLA reframed)
+- [0038 · 2026-08-15](0038-marketing-trust-line-copy-finalized-to.md) Marketing trust-line copy finalized to match the SLA reframe
+- [0039 · 2026-08-16](0039-red-line-enforcement-reversed-from-ci.md) Red-line enforcement reversed from CI to guideline-only (T-ENG-05 closed)
+- [0040 · 2026-08-19](0040-ci-cd-design-session-codebase-audit.md) CI/CD design session (28 decisions) + codebase audit
+- [0041 · 2026-08-19](0041-three-decisions-closed-after-the-ci.md) Three decisions closed after the CI/CD session
+- [0042 · 2026-08-21](0042-contrat-prestataire-v1-1-contracting-party.md) Contrat Prestataire v1.1: contracting party is « 3orsy » alone
+- [0043 · 2026-08-21](0043-documentation-restructure-phase-1-keys-and.md) Documentation restructure, phase 1: keys and the response-time domain
+- [0044 · 2026-08-29](0044-t-eng-01-aws-infrastructure-complete.md) T-ENG-01 AWS infrastructure complete (CI/CD Specification implemented)
+- [0045 · 2026-09-03](0045-frontend-infrastructure-live-3orsy-ma-deployed.md) Frontend infrastructure live — 3orsy.ma deployed via Vercel SSG with GitHub Actions CI/CD
+- [0046 · 2026-09-03](0046-frontend-infrastructure-live.md) Frontend infrastructure live (T-FE-22, T-FE-25, T-ENG-18, T-ENG-20, T-ENG-21, T-ENG-26)
+- [0047 · 2026-09-03](0047-ci-cd-security-gates-rationalized.md) CI/CD security gates rationalized (T-ENG-15, T-ENG-16, T-ENG-17)
+- [0048 · 2026-09-04](0048-t-eng-18-codeowners-implemented.md) T-ENG-18 CODEOWNERS implemented (KAN-83)
+- [0049 · 2026-09-04](0049-contact-engagement-epic-deferred-responsiveness-philosophy.md) Contact-engagement epic deferred; responsiveness philosophy settled; red line #26 reframed
+- [0050 · 2026-09-07](0050-t-eng-24-contract-check-deferred.md) T-ENG-24 Contract check deferred to backlog
+- [0051 · 2026-09-07](0051-t-eng-28-workflow-linting-deferred.md) T-ENG-28 Workflow linting deferred to backlog
+- [0052 · 2026-12-05](0052-notion-migration-choices.md) Notion migration — what moved where, and the calls made on the way
+- [0053 · 2026-12-06](0053-launch-on-hold-plan-archived.md) Launch on hold, old plan archived, fresh plan pending
+- [0054 · 2026-12-06](0054-response-time-measurement-stays-deferred.md) Response-time measurement stays deferred; legal texts to be corrected before first signature
+- [0055 · 2026-12-06](0055-free-period-dates-kept.md) Free-period dates kept despite the launch delay
+- [0056 · 2026-12-06](0056-negafa-arabic-spelling-plain-kaf.md) Negafa in Arabic is نكافة (plain kaf)
+- [0057 · 2026-12-06](0057-tagline-and-french-punctuation.md) Tagline form and French punctuation spacing
+- [0058 · 2026-12-06](0058-published-legal-texts-are-source-of-truth.md) Published legal texts are the source of truth

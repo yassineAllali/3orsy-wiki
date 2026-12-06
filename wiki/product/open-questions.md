@@ -1,0 +1,29 @@
+# Open questions
+
+Reference. Undecided items, each with its default. When one is decided: write a decision file and delete the line here. Source: Notion Bible §16 (migrated 2026-12-05).
+
+## Product
+- Which second launch city opens next — Rabat or Marrakech?
+
+## Business
+- Are wedding planners ever a category — and if consulting ships, are they competitors?
+- Vendor-funded coupons: disclosed and open to all couples, or not at all? *Default no.*
+- Featured placements outside search order — acceptable, or does red line 22 extend to them? *Default no.*
+- Is the free-period end date committed in writing at signup? *Recommended yes.*
+- Availability signal — will vendors accept even a coarse one? *Test with Fondateurs.*
+- Invitations and couple sites: free acquisition play or paid? *Default free.*
+- Diaspora-based vendors in France/Belgium — adjacent market or distraction? (GDPR)
+- Does the CNDP declaration apply to the prospect database and couple data? **Blocking for outreach at volume.** `confirm with counsel`
+
+## Legal (human-only — Yassine, with counsel)
+- **Contrat Art. 5 and privacy policy §3 say 3orsy measures vendor response time; it doesn't at launch** ([decision 0054](../../decisions/0054-response-time-measurement-stays-deferred.md)). Correct both before the first vendor signs. `confirm with counsel`
+
+- **Published CGU and privacy policy carry no version stamp, and the privacy policy does not name the data controller** (the Notion drafts did: « Responsable du traitement : 3orsy »). Decide whether to restore them on the site. `confirm with counsel`
+
+## Code tasks from wiki decisions (need Jira cards)
+- `3orsy-ui` still ships نݣافة and نقافة alongside نكافة → use نكافة only ([decision 0056](../../decisions/0056-negafa-arabic-spelling-plain-kaf.md)).
+- French strings without a space before `! ? : ;` → apply the rule ([decision 0057](../../decisions/0057-tagline-and-french-punctuation.md)).
+
+## Culture and voice
+- Open cultural questions → [wedding culture](../culture/ceremony-arc.md).
+- Native-reviewer validation of the voice lexicon is still owed.

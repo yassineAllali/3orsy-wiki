@@ -1,18 +1,101 @@
 # Owner of every keyed 3orsy value. Changed only by PR.
 #
 # key (domain.fact, kebab-case, permanent):
-#   value:    the value, exactly as it must appear in prose as {key: value}
-#   page:     wiki page that explains it (relative path)
-#   decision: decision file that set it (NNNN), if any
-#   status:   active | retired   (retired keys are never reused)
+#   value:       exactly as it must appear in prose as {key: value}
+#   page:        wiki page that explains it
+#   decision:    decision file that set it (NNNN), if any
+#   status:      active | retired   (retired keys are never reused)
+#   notion_key:  the key it had in the Notion Key Index, for tracing archive references
 #
-# Example shape (not a real fact):
-# pricing.free-end:
-#   value: "YYYY-MM-DD"
-#   page: wiki/business/pricing.md
-#   decision: "0000"
-#   status: active
-#
-# Populated in Phase 3 (Notion migration). Never invent a value.
+# Never invent a value.
 
-{}
+product.category-count:
+  value: "7"
+  page: wiki/product/marketplace.md
+  notion_key: BIB.product.categories
+  status: active
+product.cities:
+  value: "Casablanca, Rabat, Marrakech"
+  page: wiki/product/marketplace.md
+  notion_key: BIB.product.cities
+  status: active
+roadmap.launch-date:
+  value: "~1 November 2026"
+  page: wiki/roadmap/archive/launch-plan.md
+  notion_key: RM.date.launch
+  status: retired  # plan archived 2026-12-06, decision 0053
+roadmap.freeze-date:
+  value: "4 October 2026"
+  page: wiki/roadmap/archive/launch-plan.md
+  notion_key: RM.date.freeze
+  status: retired  # plan archived 2026-12-06, decision 0053
+roadmap.checkpoint-date:
+  value: "15 September 2026"
+  page: wiki/roadmap/archive/launch-plan.md
+  notion_key: RM.date.checkpoint
+  status: retired  # plan archived 2026-12-06, decision 0053
+roadmap.day1-vendor-target:
+  value: "80–100 verified vendors"
+  page: wiki/roadmap/archive/launch-plan.md
+  notion_key: RM.bar.day-1
+  status: retired  # plan archived 2026-12-06, decision 0053
+engineering.aws-region:
+  value: "eu-west-3 (Paris)"
+  page: wiki/engineering/standards.md
+  notion_key: ENG.region
+  status: active
+engineering.monthly-cost:
+  value: "~$50–80/month"
+  page: wiki/engineering/standards.md
+  notion_key: ENG.cost
+  status: active
+pricing.paid-start:
+  value: "October 2027"
+  page: wiki/business/business-model.md
+  notion_key: BM.pricing.paid-start
+  status: active
+pricing.free-end:
+  value: "30 September 2027"
+  page: wiki/legal/contrat-prestataire.md
+  notion_key: BM.pricing.free-end
+  status: active
+pricing.notice:
+  value: "at least 60 days before it applies"
+  page: wiki/legal/contrat-prestataire.md
+  notion_key: BM.pricing.notice
+  status: active
+legal.retention-vendor:
+  value: "one year after the contract ends"
+  page: wiki/legal/contrat-prestataire.md
+  notion_key: PC.retention.vendor
+  status: active
+legal.retention-couple:
+  value: "two years from transmission"
+  page: wiki/legal/politique-confidentialite.md
+  notion_key: PC.retention.couple
+  status: active
+legal.retention-technical:
+  value: "13 months"
+  page: wiki/legal/politique-confidentialite.md
+  notion_key: PC.retention.technical
+  status: active
+brand.tagline:
+  value: "Mabrouk ! Votre mariage commence ici."
+  page: wiki/brand/brand-strategy.md
+  notion_key: BRD.copy.tagline
+  status: active
+brand.promise:
+  value: "Choisissez en confiance — meilleure qualité, prix justes, zéro doute."
+  page: wiki/brand/brand-strategy.md
+  notion_key: BRD.copy.promise
+  status: active
+brand.trust-line:
+  value: "Chaque prestataire visité et vérifié · Réactivité vérifiée, réponse rapide · Contact direct, sans commission."
+  page: wiki/brand/brand-strategy.md
+  notion_key: BRD.copy.trust-line
+  status: active
+brand.quote-sent:
+  value: "C'est parti ! Nos prestataires sont sélectionnés aussi pour leur réactivité — réponse dans les meilleurs délais."
+  page: wiki/brand/brand-strategy.md
+  notion_key: BRD.copy.quote-sent
+  status: active
