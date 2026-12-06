@@ -1,4 +1,4 @@
-<!-- Contrat Prestataire v1.1 (2026-08-21). Transcribed from the Notion page "Contrat Prestataire (Vendor Agreement) — T-TRU-02" fetched 2026-12-05 (last edited 2026-08-21). Not a byte copy: verify against the Notion archive before relying on exact wording. Immutable: change only by PR. Arabic controls on conflict. Not reviewed by counsel. -->
+<!-- Contrat Prestataire v1.1 (2026-08-21). Source: Notion page "Contrat Prestataire (Vendor Agreement) — T-TRU-02" (last edited 2026-08-21). Transcribed 2026-12-05, then verified 2026-12-06 by an independent second transcription from a fresh fetch: identical line for line after normalising markup (150 lines). Not a byte copy of a Notion export. Immutable: change only by PR. Arabic controls on conflict. Not reviewed by counsel. Not yet signed by any vendor. -->
 
 # Contrat Prestataire — 3orsy
 
