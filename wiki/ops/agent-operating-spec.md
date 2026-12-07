@@ -5,13 +5,13 @@ How-to + reference: how work is defined, delegated, guarded and accepted when th
 > 3orsy is a trust product built by a team that generates plausible text at speed. Asked to complete a vendor page, an agent invents a testimonial; asked for a trust band, it invents "240+ prestataires vérifiés"; asked to build a vendor list, it renders the list as listings. None look wrong in a diff. The answer is not to slow agents down — it is to make the pipeline tell them they are wrong while correcting is still cheap.
 
 ## Sources of truth
-This wiki is strategy and knowledge · Jira KAN is execution and status · the repos are implementation.
+This wiki is strategy and knowledge · the Trello board is execution and status · the repos are implementation.
 
-## Jira lifecycle (project KAN)
-Card naming: `T-<TRACK>-<NN> · <Title>`. Find a card: `jql: "text ~ 'T-FE-11'"`. Query done and not-done separately; sort by due date (prefixes drifted).
-1. **Before:** read description, criteria, linked issues → In Progress.
-2. **During:** comment key decisions, deviations, discoveries. Scope expansion becomes a linked card and needs approval.
-3. **On completion:** Done, with a comment: what was implemented · files changed (line refs where critical) · how it was verified · known limitations · what the next card needs.
+## Trello lifecycle (board `3orsy`)
+Board: https://trello.com/b/9DlKRoIP/3orsy ([decision 0071](../../decisions/0071-jira-lost-trello-board.md)). Lists: Needs check · Open · Deferred · Superseded · Done. Card naming: `T-<TRACK>-<NN> · <Title>` for cards from the archived plan, a plain imperative title for new ones. Find a card: search the board by ID or keyword. Old `KAN-` numbers survive only as history inside card text.
+1. **Before:** read description, criteria and linked cards; comment that work has started.
+2. **During:** comment key decisions, deviations, discoveries. Scope expansion becomes a new card and needs approval.
+3. **On completion:** move to Done, with a comment: what was implemented · files changed (line refs where critical) · how it was verified · known limitations · what the next card needs.
 
 A completion report is a claim, not evidence. So is an acceptance criterion until the founder confirms it.
 

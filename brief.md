@@ -9,5 +9,5 @@
 - **Why it wins:** verified supply density, not features. Competitors already have breadth.
 - **Languages:** French + Modern Standard Arabic (RTL). No Darija locale.
 - **Team:** Yassine (founder, sole human) + AI agents. The binding constraint is Yassine's time against ~200 vendor conversations; agents parallelise everything else.
-- **Stage:** working product, pre-launch, **on hold — no launch date**; a new plan is pending ([decision 0053](decisions/0053-launch-on-hold-plan-archived.md)). Task status lives in Jira KAN, not here.
+- **Stage:** working product, pre-launch, **on hold — no launch date**; a new plan is pending ([decision 0053](decisions/0053-launch-on-hold-plan-archived.md)). Task status lives on the Trello board, not here.
 - **Repos:** `3orsy-api` (Spring Boot), `3orsy-ui` (Angular), `3orsy-wiki` (this).

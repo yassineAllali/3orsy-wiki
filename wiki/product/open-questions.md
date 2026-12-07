@@ -31,7 +31,7 @@ Not deployed or unproven as of 2026-12-06 ([infrastructure](../engineering/infra
 ## Testing ([decision 0067](../../decisions/0067-testing-direction-all-code-tdd.md))
 - TDD testing strategy for API and frontend: coverage gate, integration-test timing, `T-ENG-27`. Default: tests for every change; define during the full wiki review.
 
-## Code tasks from wiki decisions (need Jira cards)
+## Code tasks from wiki decisions (cards on the Trello board, Open list)
 - `3orsy-ui` quote modal shows success without sending anything → remove it ([decision 0070](../../decisions/0070-quote-modal-removed.md)).
 - `3orsy-ui` defines `CategoryKey` twice: 4 keys in `core/models/vendor.model.ts`, 7 in `core/data/vendors.seed.ts` → one definition matching {product.category-count: 7}. Verified in code 2026-12-07.
 - `3orsy-ui` CI `contract-check` fetches `/v3/api-docs`; the API serves `/api-docs`, so the check silently does nothing.

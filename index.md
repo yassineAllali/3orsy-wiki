@@ -40,7 +40,7 @@
 - [Infrastructure runbook](wiki/ops/infrastructure-runbook.md) — hibernate, restore, logs, rollback, rebuild
 - [Branch rulesets](wiki/ops/branch-rulesets.md) — how to apply the branching rules as GitHub rulesets (deferred)
 
-## Roadmap (status lives in Jira KAN)
+## Roadmap (status lives on the Trello board)
 - No current plan — launch on hold, re-plan pending ([decision 0053](decisions/0053-launch-on-hold-plan-archived.md))
 - Archive (history, not current): [launch plan](wiki/roadmap/archive/launch-plan.md) · [launch cards](wiki/roadmap/archive/launch-cards.md) · [northstar](wiki/roadmap/archive/northstar.md)
 

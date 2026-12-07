@@ -46,3 +46,5 @@ Karpathy-inspired posture for all agents, all work: never guess, one question at
 ## [2026-12-07] harvest | Project now reads the wiki (instructions + synced source); old skills removed; Notion left unlocked by choice, frozen by rule only; repos go private ~13 Dec (reminder set)
 
 ## [2026-12-07] decision | Quote modal removed (decision 0070)
+
+## [2026-12-07] decision | Jira lost; Trello board 3orsy rebuilt (105 cards, verified against code and the decision log) (decision 0071)

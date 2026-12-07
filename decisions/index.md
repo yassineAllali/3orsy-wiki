@@ -72,3 +72,4 @@ One line per decision, oldest first. Search before relitigating: `grep -ril <key
 - [0068 · 2026-12-06](0068-openapi-spec-served-live-never-committed.md) OpenAPI spec is served live, never committed
 - [0069 · 2026-12-07](0069-superpowers-removed-posture-is-the-rule.md) Superpowers skills removed from 3orsy-ui; the posture is the one rule set
 - [0070 · 2026-12-07](0070-quote-modal-removed.md) Quote modal removed; WhatsApp handoff is the only contact path
+- [0071 · 2026-12-07](0071-jira-lost-trello-board.md) Jira board lost; task status moves to a Trello board rebuilt and verified against code

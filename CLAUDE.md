@@ -1,6 +1,6 @@
 # 3orsy wiki — rules for every session
 
-This repo is the **single source of truth** for 3orsy: product, business, brand, culture, trust, engineering, ops, legal, roadmap and every decision. Notion is a frozen archive; never read it as current. Jira (KAN) owns task status; this wiki owns the plan and links card IDs without copying their state.
+This repo is the **single source of truth** for 3orsy: product, business, brand, culture, trust, engineering, ops, legal, roadmap and every decision. Notion is a frozen archive; never read it as current. The Trello board `3orsy` owns task status; this wiki owns the plan and links card IDs without copying their state.
 
 Always loaded with this file:
 

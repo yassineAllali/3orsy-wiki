@@ -23,4 +23,4 @@ What was decided, in one or two sentences.
 
 ## Consequences
 
-What changes, what it costs, what to watch. Follow-ups as links to Jira cards, not copied status.
+What changes, what it costs, what to watch. Follow-ups as links to Trello cards, not copied status.
