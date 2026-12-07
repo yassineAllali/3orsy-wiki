@@ -19,7 +19,7 @@ Do it once per repo, as repository admin: **Settings → Rules → Rulesets → 
 
 ## Required status checks
 - **`3orsy-api`:** `Build and Test` and `Dependency Audit` on both branches; `main` also `Enforce integration→main flow` (rule 3). Not `Migration Compatibility Proof` (conditional).
-- **`3orsy-ui`:** job names in `ci.yml` are `check-branch` (the integration-only rule, PRs to `main`), `typecheck`, `test`, `security`, `contract-check`, `build`, `workflow-lint`. Which of them are required: `UNKNOWN — needs owner`.
+- **`3orsy-ui`:** job names in `ci.yml` are `check-branch` (the integration-only rule, PRs to `main`), `typecheck`, `test`, `security`, `i18n-parity`, `contract-check`, `build`, `workflow-lint`. Which of them are required: `UNKNOWN — needs owner`.
 
 ## Verify
 Each must fail:
