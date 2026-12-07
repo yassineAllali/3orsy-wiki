@@ -73,5 +73,5 @@ The marketing hire is scoped to distribution and relationships, not content prod
 - Uncertainty is reported, not resolved: `confirm with vendors` / `confirm with counsel`. Fabricated specificity is this project's most likely failure.
 - Every session ends with a harvest ([CLAUDE.md](../../CLAUDE.md) §7). Log rejections and reversals in the card — they map where cards are underspecified.
 
-## Default methodology: Superpowers
-Agents use the [Superpowers skill framework](https://github.com/obra/superpowers) unless told otherwise: `/brainstorming` before building anything new · `/systematic-debugging` before fixing a bug · `/execute-plan` for complex tasks. Invoke before any response or action; disable per task with "skip superpowers".
+## Working method
+The posture in [CLAUDE.md](../../CLAUDE.md) is the only working method; no third-party method framework ([decision 0069](../../decisions/0069-superpowers-removed-posture-is-the-rule.md)).
