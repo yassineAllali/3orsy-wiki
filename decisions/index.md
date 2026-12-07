@@ -70,3 +70,4 @@ One line per decision, oldest first. Search before relitigating: `grep -ril <key
 - [0066 · 2026-12-06](0066-one-skill-3orsy-wiki.md) One wiki skill, 3orsy-wiki; content skills retired
 - [0067 · 2026-12-06](0067-testing-direction-all-code-tdd.md) Testing direction: all code, solid tests, TDD strategy to be defined
 - [0068 · 2026-12-06](0068-openapi-spec-served-live-never-committed.md) OpenAPI spec is served live, never committed
+- [0069 · 2026-12-07](0069-superpowers-removed-posture-is-the-rule.md) Superpowers skills removed from 3orsy-ui; the posture is the one rule set
