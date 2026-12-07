@@ -40,3 +40,5 @@ Karpathy-inspired posture for all agents, all work: never guess, one question at
 ## [2026-12-07] harvest | 3orsy-ui known issues verified in code and moved to open questions; rulesets page lists i18n-parity
 
 ## [2026-12-07] decision | Superpowers removed from 3orsy-ui (decision 0069)
+
+## [2026-12-07] harvest | Phase 4: both code repos adopt the wiki (PRs open/merged); Project instructions drafted for Yassine to paste
