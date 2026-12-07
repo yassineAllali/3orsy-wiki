@@ -32,7 +32,7 @@ Not deployed or unproven as of 2026-12-06 ([infrastructure](../engineering/infra
 - TDD testing strategy for API and frontend: coverage gate, integration-test timing, `T-ENG-27`. Default: tests for every change; define during the full wiki review.
 
 ## Code tasks from wiki decisions (need Jira cards)
-- `3orsy-ui` quote modal (`request-quote-modal`) shows success without sending anything; quote persistence is deferred ([decision 0049](../../decisions/0049-contact-engagement-epic-deferred-responsiveness-philosophy.md)), so decide: remove the modal in favour of the WhatsApp handoff, or wire it. Verified in code 2026-12-07.
+- `3orsy-ui` quote modal shows success without sending anything → remove it ([decision 0070](../../decisions/0070-quote-modal-removed.md)).
 - `3orsy-ui` defines `CategoryKey` twice: 4 keys in `core/models/vendor.model.ts`, 7 in `core/data/vendors.seed.ts` → one definition matching {product.category-count: 7}. Verified in code 2026-12-07.
 - `3orsy-ui` CI `contract-check` fetches `/v3/api-docs`; the API serves `/api-docs`, so the check silently does nothing.
 - Is `ng serve` with SSR still broken (reported 2026-08-17, production build unaffected)? Verify, then a gotcha or nothing.
