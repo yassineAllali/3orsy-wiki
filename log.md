@@ -50,3 +50,5 @@ Karpathy-inspired posture for all agents, all work: never guess, one question at
 ## [2026-12-07] decision | Jira lost; Trello board 3orsy rebuilt (105 cards, verified against code and the decision log) (decision 0071)
 
 ## [2026-12-12] decision | Agent-calls review: test-first until the TDD strategy (decision 0072)
+
+## [2026-12-12] decision | Agent-calls review: facts system removed (decision 0073)

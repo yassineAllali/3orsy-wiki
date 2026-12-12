@@ -3,7 +3,7 @@
 > One line per page. Read this, then open only what the task needs.
 
 ## Start
-- [Brief](brief.md) · [Red lines](red-lines.md) (incl. human-only) · [Facts](facts.yaml) (every keyed value) · [Log](log.md) · [Decisions](decisions/index.md) (search before relitigating)
+- [Brief](brief.md) · [Red lines](red-lines.md) (incl. human-only) · [Log](log.md) · [Decisions](decisions/index.md) (search before relitigating)
 
 ## Product
 - [Marketplace](wiki/product/marketplace.md) — problem, mechanics, journeys, categories, cities, MVP scope, principles, metrics

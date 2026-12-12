@@ -8,7 +8,7 @@ Reference. **Published text: [FR](../../raw/legal/politique-confidentialite.fr.h
 - **§3 Purposes:** connection; vendor verification; measuring vendor response time as a visibility signal; service improvement; communication.
 - **§4 Legal bases:** contract (vendors) · consent at submission (couples) · legitimate interest (technical data).
 - **§5 Sharing:** a couple's data goes only to the vendor they contact; never sold or rented; technical processors may be in Morocco or abroad, with appropriate safeguards.
-- **§6 Retention:** active vendors for their presence · former vendors {legal.retention-vendor: one year after the contract ends} · couples {legal.retention-couple: two years from transmission} · technical data identifying for {legal.retention-technical: 13 months} at most, then aggregated or anonymised.
+- **§6 Retention:** active vendors for their presence · former vendors one year after the contract ends · couples two years from transmission · technical data identifying for 13 months at most, then aggregated or anonymised.
 - **§7 Rights:** access, rectification, opposition, deletion via contact@3orsy.ma.
 - **§8 Security:** no vendor contact data in an unauthenticated API response.
 - **§10 CNDP:** 3orsy commits to declare where required. **No CNDP receipt number exists — never invent one.**

@@ -8,7 +8,7 @@ export AWS_REGION=eu-west-3
 ```
 
 ## Hibernate and restore
-Hibernate when not developing: about $20/month instead of {engineering.monthly-cost: ~$73/month}. Restore takes 5–10 minutes; RDS start is the bottleneck.
+Hibernate when not developing: about $20/month instead of the [running cost](../engineering/infrastructure.md#cost). Restore takes 5–10 minutes; RDS start is the bottleneck.
 
 ```bash
 ./infra/scripts/hibernate.sh   # ECS services → 0, stop both RDS instances

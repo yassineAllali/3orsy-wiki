@@ -25,7 +25,7 @@ jobs:
       - name: Lint
         run: scripts/lint
 
-      # Write tiers: facts.yaml, red-lines.md, raw/, wiki/legal/ change only through a PR.
+      # Write tiers: red-lines.md, raw/, wiki/legal/ change only through a PR.
       # A direct push to main that touches them fails here.
       - name: Protected paths came through a PR
         if: github.event_name == 'push' && github.event.before != '0000000000000000000000000000000000000000'
@@ -35,7 +35,7 @@ jobs:
           set -euo pipefail
           bad=0
           for sha in $(git rev-list --no-merges "${{ github.event.before }}..${{ github.sha }}"); do
-            files=$(git diff-tree --no-commit-id --name-only -r "$sha" | grep -E '^(facts\.yaml|red-lines\.md|raw/|wiki/legal/)' || true)
+            files=$(git diff-tree --no-commit-id --name-only -r "$sha" | grep -E '^(red-lines\.md|raw/|wiki/legal/)' || true)
             [ -z "$files" ] && continue
             prs=$(gh api "repos/${{ github.repository }}/commits/$sha/pulls" --jq 'map(select(.merged_at != null)) | length')
             if [ "$prs" = "0" ]; then

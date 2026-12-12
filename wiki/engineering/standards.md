@@ -9,7 +9,7 @@ Launch needs boring and automated, not bulletproof. Hardening is deferred delibe
 |---|---|---|
 | Frontend | Angular 21.2 on Vercel | `yassineAllali/3orsy-ui`. SSG via per-route render modes → [frontend delivery](frontend-delivery.md) |
 | Backend | Java 21 · Spring Boot 4 · Maven · hexagonal | Package `ma.orsy`, port 8099. Domain module has no framework imports |
-| Compute | ECS Fargate — 0.25 vCPU, 512 MB, desired count 1 | Behind an ALB, HTTPS only. Region {engineering.aws-region: eu-west-3 (Paris)}, ~20 ms to the diaspora audience |
+| Compute | ECS Fargate — 0.25 vCPU, 512 MB, desired count 1 | Behind an ALB, HTTPS only. Region eu-west-3 (Paris), ~20 ms to the diaspora audience |
 | Database | RDS PostgreSQL 16 — db.t3.micro, 20 GB gp3, single-AZ | Reachable from ECS only. Performance Insights on |
 | Migrations | Flyway, versioned, run as a separate deploy step before the service update | `ddl-auto: validate`, pinned, not env-overridable. Expand/contract required ([CI/CD](ci-cd.md#migrations)) |
 | Object storage | S3 behind CloudFront with Origin Access Control | `cdn.3orsy.ma`, 7-day cache, bucket never public |

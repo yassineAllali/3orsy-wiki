@@ -28,7 +28,7 @@ Outreach (warm network, direct, referral) → verification → concierge onboard
 - Referral chain: every onboarded vendor introduces two peers.
 
 ## Categories and cities
-- Core categories {product.category-count: 7}, all required per launch city:
+- Core categories 7, all required per launch city:
 
 | # | Category (FR) | Active at | Note |
 |---|---|---|---|
@@ -41,7 +41,7 @@ Outreach (warm network, direct, referral) → verification → concierge onboard
 | 7 | Beauté (coiffure, maquillage, henné) | hammam, lhenna, l3ars | Henna artist ≠ general beauty |
 
 - Amariya is a negafa add-on and bookable line item, not an eighth category.
-- Launch cities: {product.cities: Casablanca, Rabat, Marrakech} — Casablanca for volume, Rabat for proximity and quality, Marrakech for diaspora destination weddings.
+- Launch cities: Casablanca, Rabat, Marrakech — Casablanca for volume, Rabat for proximity and quality, Marrakech for diaspora destination weddings.
 - Density rule: a category with fewer than three live options in a city is hidden in that city, not shown thin. If supply falls behind, cut to two cities rather than dilute.
 - Past bug: a matcher folded makeup and dress into negafa, collapsing two categories with distinct spend. Categorization logic lives in one place only.
 

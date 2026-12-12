@@ -33,7 +33,7 @@ Not deployed or unproven as of 2026-12-06 ([infrastructure](../engineering/infra
 
 ## Code tasks from wiki decisions (cards on the Trello board, Open list)
 - `3orsy-ui` quote modal shows success without sending anything → remove it ([decision 0070](../../decisions/0070-quote-modal-removed.md)).
-- `3orsy-ui` defines `CategoryKey` twice: 4 keys in `core/models/vendor.model.ts`, 7 in `core/data/vendors.seed.ts` → one definition matching {product.category-count: 7}. Verified in code 2026-12-07.
+- `3orsy-ui` defines `CategoryKey` twice: 4 keys in `core/models/vendor.model.ts`, 7 in `core/data/vendors.seed.ts` → one definition matching the [core categories](marketplace.md#categories-and-cities). Verified in code 2026-12-07.
 - `3orsy-ui` CI `contract-check` fetches `/v3/api-docs`; the API serves `/api-docs`, so the check silently does nothing.
 - Is `ng serve` with SSR still broken (reported 2026-08-17, production build unaffected)? Verify, then a gotcha or nothing.
 - `3orsy-ui` still ships نݣافة and نقافة alongside نكافة → use نكافة only ([decision 0056](../../decisions/0056-negafa-arabic-spelling-plain-kaf.md)).

@@ -23,12 +23,12 @@ If 3orsy were a person: the one at the celebration who knows everyone, connects 
 ## Messaging
 | Slot | Text |
 |---|---|
-| Tagline | {brand.tagline: Mabrouk ! Votre mariage commence ici.} |
+| Tagline | Mabrouk ! Votre mariage commence ici. |
 | Value proposition | "Les meilleurs prestataires de mariage du Maroc, sélectionnés pour votre grand jour." |
 | French punctuation | Space before `! ? : ;` in all French copy, narrow non-breaking in the app ([decision 0057](../../decisions/0057-tagline-and-french-punctuation.md)) |
-| Brand promise | {brand.promise: Choisissez en confiance — meilleure qualité, prix justes, zéro doute.} |
-| Trust line (approved) | {brand.trust-line: Chaque prestataire visité et vérifié · Réactivité vérifiée, réponse rapide · Contact direct, sans commission.} |
-| Quote sent (approved) | {brand.quote-sent: C'est parti ! Nos prestataires sont sélectionnés aussi pour leur réactivité — réponse dans les meilleurs délais.} |
+| Brand promise | Choisissez en confiance — meilleure qualité, prix justes, zéro doute. |
+| Trust line (approved) | Chaque prestataire visité et vérifié · Réactivité vérifiée, réponse rapide · Contact direct, sans commission. |
+| Quote sent (approved) | C'est parti ! Nos prestataires sont sélectionnés aussi pour leur réactivité — réponse dans les meilleurs délais. |
 
 - No page, repo file or meta tag restates the two response-time strings without their key. A stated hour count is a promise the vendor agreement does not back ([verification policy](../trust/verification-policy.md)). A "garanti(e)" variant was considered and rejected ([decision 0038](../../decisions/0038-marketing-trust-line-copy-finalized-to.md)).
 - As of 2026-08-21 the retired "Réponse sous 24 h" was still live in `index.html` meta, `og:` and `twitter:` descriptions (fix: T-FE-08). Check `main`.

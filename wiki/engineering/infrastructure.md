@@ -4,7 +4,7 @@ Reference: what is deployed on AWS today. Verified against the live account on 2
 
 Names only: no account ID, ARNs, resource IDs or endpoints. Look them up with the AWS CLI (`aws <service> describe-*`). Secrets live in Parameter Store and are never written down.
 
-Region: {engineering.aws-region: eu-west-3 (Paris)}. The CDN certificate is in `us-east-1` (CloudFront requires it).
+Region: see [standards](standards.md#stack). The CDN certificate is in `us-east-1` (CloudFront requires it).
 
 ## Topology
 ```
@@ -45,7 +45,7 @@ Parameters per environment: `db/url`, `db/username`, `db/password`, `jwt/secret-
 Plain environment variables in the task definition: `SPRING_PROFILES_ACTIVE` (`prod` / `uat`) · `SWAGGER_ENABLED` (`false` / `true`) · `COOKIE_SECURE` (`true` both) · `COOKIE_SAME_SITE` (`Strict` / `Lax`). Telegram variables (`TELEGRAM_*`) exist in the app for security alerts and default to off.
 
 ## Cost
-{engineering.monthly-cost: ~$73/month} when running, estimated, not a measured bill: Fargate prod ~$14 · Fargate UAT ~$10 · RDS 2× ~$28 · ALB ~$16 · CloudWatch Logs ~$2 · CloudFront, Route 53, S3 ~$1 each · Parameter Store free. Hibernated: about $20/month (ALB, S3, CloudFront, Route 53, ECR keep running). Vercel is billed separately.
+~$73/month when running, estimated, not a measured bill: Fargate prod ~$14 · Fargate UAT ~$10 · RDS 2× ~$28 · ALB ~$16 · CloudWatch Logs ~$2 · CloudFront, Route 53, S3 ~$1 each · Parameter Store free. Hibernated: about $20/month (ALB, S3, CloudFront, Route 53, ECR keep running). Vercel is billed separately.
 
 ## State on 2026-12-06
 - Hibernated: both ECS services at desired count 0; both RDS instances stopped on 2026-12-06. They had been running idle since at least late November: the guard below never fired.

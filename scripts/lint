@@ -4,18 +4,13 @@
 Usage: scripts/lint [ROOT]          (ROOT defaults to the repo root)
 
 Checks
-  facts      facts.yaml shape: key format, value, status, page/decision exist
-  refs       every {key: value} in prose: key exists, active, value matches
-  unkeyed    an active fact value appearing in prose without its key
-  links      relative markdown links resolve; no [[wikilinks]]
+  links      relative markdown links resolve (not checked in decisions/, which are history); no [[wikilinks]]
   budget     always-loaded set (CLAUDE.md, brief, red-lines, index) <= 4000 tokens
   decisions  file name, frontmatter, status, supersede links are reciprocal
   index      every wiki page, gotchas file and skill in index.md; every decision in decisions/index.md
   gotchas    every bullet follows `- [YYYY-MM-DD] ... ([evidence](link))`
   log        every heading follows `## [YYYY-MM-DD] <type> | <summary>`
 
-Scope: fact checks (refs, unkeyed) skip raw/ (immutable sources), decisions/, log.md and
-any */archive/ page (history may quote old or retired values), and code spans/fences (examples).
 """
 import re
 import sys
@@ -27,11 +22,9 @@ ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().paren
 ALWAYS_LOADED = ["CLAUDE.md", "brief.md", "red-lines.md", "index.md"]
 TOKEN_BUDGET = 4000
 CHARS_PER_TOKEN = 3.5  # conservative estimate; Arabic/French tokenise denser than English
-KEY_RE = re.compile(r"^[a-z0-9-]+(\.[a-z0-9-]+)+$")
-REF_RE = re.compile(r"\{([a-z0-9-]+(?:\.[a-z0-9-]+)+):\s*([^{}]+?)\}")
 LINK_RE = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 DECISION_STATUS = {"proposed", "accepted", "superseded", "rejected"}
-DECISION_FIELDS = ["id", "title", "status", "date", "deciders", "supersedes", "superseded_by", "keys"]
+DECISION_FIELDS = ["id", "title", "status", "date", "deciders", "supersedes", "superseded_by"]
 LOG_TYPES = {"setup", "harvest", "migrate", "lint", "decision"}
 SKIP_DIRS = {".git", ".obsidian", ".trash", "node_modules"}
 
@@ -67,63 +60,6 @@ def frontmatter(text):
         return None
 
 
-# ---------------------------------------------------------------- facts
-def load_facts():
-    path = ROOT / "facts.yaml"
-    if not path.exists():
-        err("facts", "facts.yaml", "missing")
-        return {}
-    try:
-        data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
-    except yaml.YAMLError as e:
-        err("facts", "facts.yaml", f"invalid YAML: {e}")
-        return {}
-    if not isinstance(data, dict):
-        err("facts", "facts.yaml", "top level must be a mapping")
-        return {}
-    for key, f in data.items():
-        where = f"facts.yaml:{key}"
-        if not KEY_RE.match(str(key)):
-            err("facts", where, "key must be domain.fact, lowercase kebab-case")
-        if not isinstance(f, dict) or "value" not in f:
-            err("facts", where, "needs a `value`")
-            continue
-        if f.get("status", "active") not in {"active", "retired"}:
-            err("facts", where, "status must be active or retired")
-        if f.get("page") and not (ROOT / f["page"]).exists():
-            err("facts", where, f"page {f['page']} does not exist")
-        if f.get("decision") and not list((ROOT / "decisions").glob(f"{f['decision']}-*.md")):
-            err("facts", where, f"decision {f['decision']} does not exist")
-    return data
-
-
-def fact_scope(p):
-    r = rel(p)
-    return not (r.startswith("raw/") or r.startswith("decisions/") or r == "log.md" or "/archive/" in r)
-
-
-def check_refs_and_unkeyed(facts):
-    active = {k: str(f["value"]) for k, f in facts.items()
-              if isinstance(f, dict) and "value" in f and f.get("status", "active") == "active"}
-    for p in md_files():
-        if not fact_scope(p):
-            continue
-        text = strip_code(p.read_text(encoding="utf-8"))
-        for n, line in enumerate(text.splitlines(), 1):
-            for key, val in REF_RE.findall(line):
-                where = f"{rel(p)}:{n}"
-                if key not in facts:
-                    err("refs", where, f"{{{key}}} is not in facts.yaml")
-                elif facts[key].get("status") == "retired":
-                    err("refs", where, f"{{{key}}} is retired")
-                elif val.strip() != str(facts[key]["value"]):
-                    err("refs", where, f"{{{key}}} says '{val.strip()}', facts.yaml says '{facts[key]['value']}'")
-            bare = REF_RE.sub("", line)
-            for key, val in active.items():
-                if len(val) >= 4 and re.search(rf"(?<![\w]){re.escape(val)}(?![\w])", bare):
-                    err("unkeyed", f"{rel(p)}:{n}", f"value '{val}' of {key} appears without its key; write {{{key}: {val}}}")
-
-
 # ---------------------------------------------------------------- links
 def check_links():
     for p in md_files():
@@ -137,7 +73,8 @@ def check_links():
                 if re.match(r"^(https?:|mailto:|#)", target):
                     continue
                 path = target.split("#")[0]
-                if path and not (p.parent / path).resolve().exists():
+                # decisions are immutable history: they may point at files removed later
+                if path and not rel(p).startswith("decisions/") and not (p.parent / path).resolve().exists():
                     err("links", f"{rel(p)}:{n}", f"broken link {target}")
 
 
@@ -237,8 +174,6 @@ def check_log():
 
 
 def main():
-    facts = load_facts()
-    check_refs_and_unkeyed(facts)
     check_links()
     tokens = check_budget()
     check_decisions()
@@ -247,7 +182,7 @@ def main():
     check_log()
     for e in errors:
         print(e)
-    print(f"{'FAIL' if errors else 'OK'}: {len(errors)} error(s), {len(facts)} fact(s), always-loaded ~{tokens}/{TOKEN_BUDGET} tokens")
+    print(f"{'FAIL' if errors else 'OK'}: {len(errors)} error(s), always-loaded ~{tokens}/{TOKEN_BUDGET} tokens")
     sys.exit(1 if errors else 0)
 
 

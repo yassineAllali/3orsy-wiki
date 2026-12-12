@@ -4,7 +4,7 @@
 
 Reference + explanation. Card bodies → [launch cards](launch-cards.md). Task **status lives in Jira KAN**; ✅ markers from Notion were removed in migration, ⏸️ deferrals kept (scope decisions). Source: Notion First Launch Roadmap, last edited 2026-09-07 (migrated 2026-12-05).
 
-**Agent-executable plan from working product to public launch {roadmap.launch-date: ~1 November 2026}.**
+**Agent-executable plan from working product to public launch ~1 November 2026.**
 
 Everything that must be true on launch day, and nothing else. Anything valuable but not launch-blocking → [Northstar Roadmap](northstar.md).
 
@@ -25,7 +25,7 @@ Cards are the unit of work. Gates: Agent Operating Spec §3. History and reverse
 
 **Competitive reality (Aug 2026):** Zafaf.ma, MariagesMaroc.com and Dar Laaroussa are live with the same vocabulary — negafa as a category, "avis vérifiés", WhatsApp, per-city pages. Zafaf.ma claims thousands of vendors via unclaimed auto-assembled profiles with imported reviews. **Breadth is taken and cheap.** Nobody has a vendor who agreed to be listed, was checked first, and knows a fast reply keeps them visible.
 
-> **The day-1 bar.** {roadmap.day1-vendor-target: 80–100 verified vendors}, all 7 core categories, 2–3 cities, each with a complete professional page and a measured response time — served from production that deploys automatically, respects the red-line guidelines, is security-scanned, and load-tested at 10× expected day-1 traffic.
+> **The day-1 bar.** 80–100 verified vendors, all 7 core categories, 2–3 cities, each with a complete professional page and a measured response time — served from production that deploys automatically, respects the red-line guidelines, is security-scanned, and load-tested at 10× expected day-1 traffic.
 
 ⚠️ Internal target. 🔒 Never printed in copy as a fact.
 
@@ -115,7 +115,7 @@ Shorter chains: `T-API-15` OpenAPI → `T-ENG-24` contract check · `T-FE-17` re
 
 `063` `T-API-11` images · `064` `T-API-12` versioning + Swagger · `065` `T-PRD-03` synonyms · `066` `T-PRD-04` vendor dashboard · `067` `T-DEM-03` waitlist
 
-🔒 **Feature freeze: {roadmap.freeze-date: 4 October 2026}.** Nothing after this point adds a user-visible feature. Everything after is hardening, measurement, content and audit.
+🔒 **Feature freeze: 4 October 2026.** Nothing after this point adds a user-visible feature. Everything after is hardening, measurement, content and audit.
 
 ## W8 · to Oct 11
 
@@ -137,7 +137,7 @@ Shorter chains: `T-API-15` OpenAPI → `T-ENG-24` contract check · `T-FE-17` re
 
 # 12. 🚩 The launch-scope checkpoint
 
-Date: {roadmap.checkpoint-date: 15 September 2026}.
+Date: 15 September 2026.
 
 One decision, on evidence, on one day. **Purely a supply decision** — with agents, "the product isn't ready" is no longer a plausible reason to slip.
 

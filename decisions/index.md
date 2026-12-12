@@ -74,3 +74,4 @@ One line per decision, oldest first. Search before relitigating: `grep -ril <key
 - [0070 · 2026-12-07](0070-quote-modal-removed.md) Quote modal removed; WhatsApp handoff is the only contact path
 - [0071 · 2026-12-07](0071-jira-lost-trello-board.md) Jira board lost; task status moves to a Trello board rebuilt and verified against code
 - [0072 · 2026-12-12](0072-test-first-until-tdd-strategy.md) Test-first on every code change until the TDD strategy is written
+- [0073 · 2026-12-12](0073-facts-system-removed.md) The facts system is removed; a value lives once on its owner page

@@ -37,7 +37,7 @@ Rigour scales with the task; asking instead of guessing does not.
 
 | Kind | Place | Rule |
 |---|---|---|
-| Keyed values (dates, prices, cities, categories, claims) | `facts.yaml` | The only owner of a value |
+| Values (dates, prices, cities, categories, claims) | their owner page | Stated once; elsewhere a link |
 | Explanation, reference, how-to | `wiki/<domain>/<page>.md` | One page = one kind (Diátaxis); one topic |
 | Decisions | `decisions/NNNN-slug.md` | One file per decision, `decisions/_template.md` |
 | Gotchas | `gotchas/<domain>.md` | One line each: `- [YYYY-MM-DD] what bit us → what to do instead ([evidence](link))` |
@@ -47,12 +47,11 @@ Rigour scales with the task; asking instead of guessing does not.
 
 Domains: `product` · `business` · `brand` · `culture` · `trust` · `engineering` · `ops` · `legal` · `roadmap`.
 
-## 3. Facts
+## 3. Values
 
-- A value appears in prose **only** as `{key: value}`, e.g. `{pricing.free-end: YYYY-MM-DD}`. CI fails if the value differs from `facts.yaml` or if a keyed value appears without its key.
-- Keys are `domain.fact`, kebab-case, permanent, never renamed. Retire a key with `status: retired`; never reuse it.
-- **Never invent a value.** If a fact has no key and no stated source, write `UNKNOWN — needs owner` and say so in your reply.
-- Changing a fact: edit `facts.yaml` → update the `{key: value}` occurrences (`grep -rn "{key"`) → run `scripts/lint` → write a decision file → open a PR.
+- A value (date, price, count, name, claim) is stated **once, on its owner page**; other pages link to that page instead of repeating it. Legal summaries may quote their own text.
+- **Never invent a value.** If a value has no owner page and no stated source, write `UNKNOWN — needs owner` and say so in your reply.
+- Changing a value: edit it on its owner page → search the wiki for the old value (`grep -rn`) and fix any copy → write a decision file.
 
 ## 4. Decisions
 
@@ -72,14 +71,14 @@ Domains: `product` · `business` · `brand` · `culture` · `trust` · `engineer
 - Edit in place. No "correction" or "amendment" blocks; history lives in git and `decisions/`.
 - Relative markdown links (`[Pricing](../business/pricing.md)`), never `[[wikilinks]]`. Cite sections by heading name, not number.
 - New page → one line in `index.md`; new decision → one line in `decisions/index.md`; same commit.
-- Write tiers: **direct commit** for `log.md`, `gotchas/`, new `decisions/`, wiki prose. **PR** for `facts.yaml`, `red-lines.md`, `raw/`, `wiki/legal/`.
+- Write tiers: **direct commit** for `log.md`, `gotchas/`, new `decisions/`, wiki prose. **PR** for `red-lines.md`, `raw/`, `wiki/legal/`.
 - Always-loaded set (this file + brief + red lines + index) must stay ≤ 4,000 tokens. Move detail out, never squeeze it in.
 
 ## 7. Harvest — before your final reply, every session
 
 1. New decision made? → decision file.
 2. Something bit you or would bite the next session? → one line in `gotchas/<domain>.md`.
-3. A fact changed? → section 3 flow.
+3. A value changed? → section 3 flow.
 4. A page is now wrong? → fix it in place.
 5. Append to `log.md`: `## [YYYY-MM-DD] harvest | <one-line summary>`.
 6. `scripts/lint`, commit, push. Report what you changed and what you left.

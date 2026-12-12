@@ -18,7 +18,7 @@ Reference + explanation: value exchange, revenue, phasing, free period, Fondateu
 |---|---|---|
 | 1 | Free for vendors — build supply and trust | Now → launch |
 | 2 | Free for couples — build demand and traffic | Launch onward, permanent for couples |
-| 3 | Vendor subscriptions, once value is proven | {pricing.paid-start: October 2027} |
+| 3 | Vendor subscriptions, once value is proven | October 2027 |
 
 **Why that date — the vendor's evidence cycle, not a round number.** A vendor listed in November receives requests from December, converts some in January–March, and those weddings happen in June–September 2027. Only then has the vendor seen the money 3orsy produced. Free runs through the first full wedding season (launch to ~September 2027); October is also the start of the second diaspora research season, when renewal has obvious forward value.
 
