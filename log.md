@@ -56,3 +56,5 @@ Karpathy-inspired posture for all agents, all work: never guess, one question at
 ## [2026-12-12] harvest | Agent-calls review: Notion leftovers stay archived; repo skill matches the saved account copy
 
 ## [2026-12-12] harvest | Agent-calls review closed: calls 6-8 kept as made (API CLAUDE.md wording, runbook rebuild scope, Trello corrections); CategoryKey card pointer moved from facts.yaml to marketplace.md
+
+## [2026-12-12] harvest | facts.yaml deletion kept as committed; write-tier slip recorded as a wiki gotcha
