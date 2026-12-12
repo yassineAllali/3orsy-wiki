@@ -29,7 +29,7 @@ Not deployed or unproven as of 2026-12-06 ([infrastructure](../engineering/infra
 - **RDS auto-stop guard unproven** — the rule now matches `RDS-EVENT-0154`, which fires while the instance is still starting; a stop call may fail then. Default: check the `rds-auto-stop` logs after the first auto-start (around 2026-12-13); if the stop failed, make the Lambda wait for `available`.
 
 ## Testing ([decision 0067](../../decisions/0067-testing-direction-all-code-tdd.md))
-- TDD testing strategy for API and frontend: coverage gate, integration-test timing, `T-ENG-27`. Default: tests for every change; define during the full wiki review.
+- TDD testing strategy for API and frontend: coverage gate, integration-test timing, `T-ENG-27`. Default: test-first on every change ([decision 0072](../../decisions/0072-test-first-until-tdd-strategy.md)); define during the full wiki review.
 
 ## Code tasks from wiki decisions (cards on the Trello board, Open list)
 - `3orsy-ui` quote modal shows success without sending anything → remove it ([decision 0070](../../decisions/0070-quote-modal-removed.md)).

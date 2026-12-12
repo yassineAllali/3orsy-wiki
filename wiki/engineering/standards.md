@@ -44,7 +44,7 @@ The generated OpenAPI spec is the contract. All user-facing entities carry FR/AR
 - FR/AR key parity is a permanent build gate.
 
 ## Testing
-> ⚠️ **Draft pending the testing strategy** ([decision 0067](../../decisions/0067-testing-direction-all-code-tdd.md)): direction is solid tests for all code, API and frontend; TDD strategy to be defined. Until then, write tests for every change.
+> ⚠️ **Draft pending the testing strategy** ([decision 0067](../../decisions/0067-testing-direction-all-code-tdd.md)): direction is solid tests for all code, API and frontend; TDD strategy to be defined. Until then, every code change is test-first: failing test, then code ([decision 0072](../../decisions/0072-test-first-until-tdd-strategy.md)).
 
 - Domain coverage gate (JaCoCo) in CI: every domain service method gets a happy and a failure path; every value-object rule and domain exception a test. **Not in place** — `T-ENG-27`, deferred. Use a ratchet (floor = current, never decreases), not a fixed target.
 - Integration tests are post-launch, with one pre-launch carve-out: the listing-status constraint (T-ENG-06), Testcontainers against real Postgres.
