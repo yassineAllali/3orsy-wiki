@@ -52,3 +52,5 @@ Karpathy-inspired posture for all agents, all work: never guess, one question at
 ## [2026-12-12] decision | Agent-calls review: test-first until the TDD strategy (decision 0072)
 
 ## [2026-12-12] decision | Agent-calls review: facts system removed (decision 0073)
+
+## [2026-12-12] harvest | Agent-calls review: Notion leftovers stay archived; repo skill matches the saved account copy

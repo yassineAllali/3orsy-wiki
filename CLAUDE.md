@@ -57,7 +57,7 @@ Domains: `product` · `business` · `brand` · `culture` · `trust` · `engineer
 
 - Every decision gets a file. Number = next free `NNNN`.
 - An accepted decision's body is never rewritten. A change of mind is a **new** decision with `supersedes: NNNN`; set the old one's `status: superseded` and `superseded_by`.
-- Before relitigating anything, search `decisions/` (by keyword and by key).
+- Before relitigating anything, search `decisions/` by keyword.
 
 ## 5. Conflicts
 
