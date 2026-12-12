@@ -75,3 +75,4 @@ One line per decision, oldest first. Search before relitigating: `grep -ril <key
 - [0071 · 2026-12-07](0071-jira-lost-trello-board.md) Jira board lost; task status moves to a Trello board rebuilt and verified against code
 - [0072 · 2026-12-12](0072-test-first-until-tdd-strategy.md) Test-first on every code change until the TDD strategy is written
 - [0073 · 2026-12-12](0073-facts-system-removed.md) The facts system is removed; a value lives once on its owner page
+- [0074 · 2026-12-12](0074-yassine-todos-in-wiki.md) Yassine's personal to-dos live in `todos.md`; Trello keeps work cards

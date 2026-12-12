@@ -1,6 +1,6 @@
 # 3orsy wiki — rules for every session
 
-This repo is the **single source of truth** for 3orsy: product, business, brand, culture, trust, engineering, ops, legal, roadmap and every decision. Notion is a frozen archive; never read it as current. The Trello board `3orsy` owns task status; this wiki owns the plan and links card IDs without copying their state.
+This repo is the **single source of truth** for 3orsy: product, business, brand, culture, trust, engineering, ops, legal, roadmap and every decision. Notion is a frozen archive; never read it as current. The Trello board `3orsy` owns task status; Yassine's own to-dos live in `todos.md`; this wiki owns the plan and links card IDs without copying their state.
 
 Always loaded with this file:
 
@@ -43,6 +43,7 @@ Rigour scales with the task; asking instead of guessing does not.
 | Gotchas | `gotchas/<domain>.md` | One line each: `- [YYYY-MM-DD] what bit us → what to do instead ([evidence](link))` |
 | Immutable sources (signed legal, research, transcripts) | `raw/` | Never edited; changed only by PR |
 | Session history | `log.md` | Append-only, one heading per event |
+| Yassine's to-dos | `todos.md` | Read when he asks about his to-dos; add when he asks to keep something for later |
 | Procedures for agents | `skills/<name>/SKILL.md` | Agent Skills format |
 
 Domains: `product` · `business` · `brand` · `culture` · `trust` · `engineering` · `ops` · `legal` · `roadmap`.
